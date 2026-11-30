@@ -1,226 +1,226 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "民泊制度ポータル 都道府県別届出状況一覧",
   "sourceUrl": "https://www.mlit.go.jp/kankocho/minpaku/business/host/construction_situation.html",
-  "pdfUrl": "https://www.mlit.go.jp/kankocho/minpaku/business/host/content/002024797.pdf",
-  "asOf": "2026-09-15",
+  "pdfUrl": "https://www.mlit.go.jp/kankocho/minpaku/business/host/content/002048176.pdf",
+  "asOf": "2026-11-16",
   "totals": {
     "prefecture": {
-      "filed": 21713,
-      "closed": 5594,
-      "homes": 16119
+      "filed": 22444,
+      "closed": 5841,
+      "homes": 16603
     },
     "city": {
-      "filed": 19119,
-      "closed": 9414,
-      "homes": 9705
+      "filed": 19888,
+      "closed": 9686,
+      "homes": 10202
     },
     "ward": {
-      "filed": 27100,
-      "closed": 9887,
-      "homes": 17213
+      "filed": 28013,
+      "closed": 10263,
+      "homes": 17750
     },
     "all": {
-      "filed": 67932,
-      "closed": 24895,
-      "homes": 43037
+      "filed": 70345,
+      "closed": 25790,
+      "homes": 44555
     }
   },
-  "managers": 4740,
-  "brokers": 66,
+  "managers": 4922,
+  "brokers": 67,
   "tokku": {
-    "rooms": 30921,
-    "asOfLabel": "令和8年6月末"
+    "rooms": 30351,
+    "asOfLabel": "令和8年8月末"
   },
   "areas": {
     "北海道": {
       "prefecture": "北海道",
-      "filed": 8312,
-      "closed": 3680,
-      "homes": 4632,
+      "filed": 8756,
+      "closed": 3792,
+      "homes": 4964,
       "breakdown": [
         {
           "name": "札幌市",
           "kind": "city",
-          "filed": 6227,
-          "closed": 3124,
-          "homes": 3103
+          "filed": 6592,
+          "closed": 3201,
+          "homes": 3391
         },
         {
           "name": "北海道",
           "kind": "prefecture",
-          "filed": 2085,
-          "closed": 556,
-          "homes": 1529
+          "filed": 2164,
+          "closed": 591,
+          "homes": 1573
         }
       ]
     },
     "東京都": {
       "prefecture": "東京都",
-      "filed": 27885,
-      "closed": 10071,
-      "homes": 17814,
+      "filed": 28806,
+      "closed": 10463,
+      "homes": 18343,
       "breakdown": [
         {
           "name": "新宿区",
           "kind": "ward",
-          "filed": 5767,
-          "closed": 1787,
-          "homes": 3980
+          "filed": 5990,
+          "closed": 1857,
+          "homes": 4133
         },
         {
           "name": "墨田区",
           "kind": "ward",
-          "filed": 3402,
-          "closed": 1147,
-          "homes": 2255
+          "filed": 3405,
+          "closed": 1224,
+          "homes": 2181
         },
         {
           "name": "渋谷区",
           "kind": "ward",
-          "filed": 3055,
-          "closed": 1226,
-          "homes": 1829
+          "filed": 3070,
+          "closed": 1253,
+          "homes": 1817
         },
         {
           "name": "豊島区",
           "kind": "ward",
-          "filed": 2988,
-          "closed": 1178,
-          "homes": 1810
+          "filed": 2996,
+          "closed": 1220,
+          "homes": 1776
         },
         {
           "name": "台東区",
           "kind": "ward",
-          "filed": 2556,
-          "closed": 1097,
-          "homes": 1459
+          "filed": 2821,
+          "closed": 1146,
+          "homes": 1675
         },
         {
           "name": "港区",
           "kind": "ward",
-          "filed": 1532,
-          "closed": 632,
-          "homes": 900
+          "filed": 1744,
+          "closed": 638,
+          "homes": 1106
         },
         {
           "name": "北区",
           "kind": "ward",
-          "filed": 883,
-          "closed": 273,
-          "homes": 610
+          "filed": 906,
+          "closed": 301,
+          "homes": 605
         },
         {
           "name": "世田谷区",
           "kind": "ward",
-          "filed": 784,
-          "closed": 225,
-          "homes": 559
+          "filed": 804,
+          "closed": 234,
+          "homes": 570
         },
         {
           "name": "江戸川区",
           "kind": "ward",
-          "filed": 804,
-          "closed": 252,
+          "filed": 808,
+          "closed": 256,
           "homes": 552
         },
         {
           "name": "東京都",
           "kind": "prefecture",
-          "filed": 683,
-          "closed": 151,
-          "homes": 532
+          "filed": 690,
+          "closed": 167,
+          "homes": 523
         },
         {
           "name": "中野区",
           "kind": "ward",
-          "filed": 776,
-          "closed": 280,
-          "homes": 496
-        },
-        {
-          "name": "板橋区",
-          "kind": "ward",
-          "filed": 684,
-          "closed": 236,
-          "homes": 448
+          "filed": 801,
+          "closed": 296,
+          "homes": 505
         },
         {
           "name": "杉並区",
           "kind": "ward",
-          "filed": 617,
-          "closed": 171,
-          "homes": 446
+          "filed": 624,
+          "closed": 175,
+          "homes": 449
+        },
+        {
+          "name": "板橋区",
+          "kind": "ward",
+          "filed": 693,
+          "closed": 256,
+          "homes": 437
         },
         {
           "name": "葛飾区",
           "kind": "ward",
-          "filed": 801,
-          "closed": 435,
-          "homes": 366
+          "filed": 804,
+          "closed": 444,
+          "homes": 360
         },
         {
           "name": "文京区",
           "kind": "ward",
-          "filed": 532,
-          "closed": 188,
-          "homes": 344
-        },
-        {
-          "name": "足立区",
-          "kind": "ward",
-          "filed": 404,
-          "closed": 113,
-          "homes": 291
+          "filed": 537,
+          "closed": 189,
+          "homes": 348
         },
         {
           "name": "品川区",
           "kind": "ward",
-          "filed": 444,
-          "closed": 186,
-          "homes": 258
+          "filed": 493,
+          "closed": 187,
+          "homes": 306
+        },
+        {
+          "name": "足立区",
+          "kind": "ward",
+          "filed": 411,
+          "closed": 118,
+          "homes": 293
         },
         {
           "name": "大田区",
           "kind": "ward",
-          "filed": 443,
-          "closed": 194,
-          "homes": 249
-        },
-        {
-          "name": "練馬区",
-          "kind": "ward",
-          "filed": 162,
-          "closed": 49,
-          "homes": 113
+          "filed": 457,
+          "closed": 195,
+          "homes": 262
         },
         {
           "name": "中央区",
           "kind": "ward",
-          "filed": 126,
+          "filed": 140,
           "closed": 19,
-          "homes": 107
+          "homes": 121
+        },
+        {
+          "name": "練馬区",
+          "kind": "ward",
+          "filed": 163,
+          "closed": 51,
+          "homes": 112
         },
         {
           "name": "千代田区",
           "kind": "ward",
-          "filed": 69,
+          "filed": 70,
           "closed": 13,
-          "homes": 56
+          "homes": 57
         },
         {
           "name": "江東区",
           "kind": "ward",
-          "filed": 112,
-          "closed": 64,
-          "homes": 48
+          "filed": 116,
+          "closed": 65,
+          "homes": 51
         },
         {
           "name": "八王子市",
           "kind": "city",
-          "filed": 62,
+          "filed": 63,
           "closed": 25,
-          "homes": 37
+          "homes": 38
         },
         {
           "name": "町田市",
@@ -232,214 +232,214 @@
         {
           "name": "目黒区",
           "kind": "ward",
-          "filed": 53,
+          "filed": 54,
           "closed": 28,
-          "homes": 25
+          "homes": 26
         },
         {
           "name": "荒川区",
           "kind": "ward",
           "filed": 106,
-          "closed": 94,
-          "homes": 12
+          "closed": 98,
+          "homes": 8
         }
       ]
     },
     "青森県": {
       "prefecture": "青森県",
-      "filed": 185,
-      "closed": 19,
-      "homes": 166,
+      "filed": 194,
+      "closed": 20,
+      "homes": 174,
       "breakdown": [
         {
           "name": "青森県",
           "kind": "prefecture",
-          "filed": 185,
-          "closed": 19,
-          "homes": 166
+          "filed": 194,
+          "closed": 20,
+          "homes": 174
         }
       ]
     },
     "宮城県": {
       "prefecture": "宮城県",
-      "filed": 271,
+      "filed": 287,
       "closed": 79,
-      "homes": 192,
+      "homes": 208,
       "breakdown": [
         {
           "name": "宮城県",
           "kind": "prefecture",
-          "filed": 179,
+          "filed": 183,
           "closed": 53,
-          "homes": 126
+          "homes": 130
         },
         {
           "name": "仙台市",
           "kind": "city",
-          "filed": 92,
+          "filed": 104,
           "closed": 26,
-          "homes": 66
+          "homes": 78
         }
       ]
     },
     "岩手県": {
       "prefecture": "岩手県",
-      "filed": 164,
+      "filed": 167,
       "closed": 33,
-      "homes": 131,
+      "homes": 134,
       "breakdown": [
         {
           "name": "岩手県",
           "kind": "prefecture",
-          "filed": 164,
+          "filed": 167,
           "closed": 33,
-          "homes": 131
+          "homes": 134
         }
       ]
     },
     "新潟県": {
       "prefecture": "新潟県",
-      "filed": 587,
-      "closed": 121,
-      "homes": 466,
+      "filed": 611,
+      "closed": 122,
+      "homes": 489,
       "breakdown": [
         {
           "name": "新潟県",
           "kind": "prefecture",
-          "filed": 544,
-          "closed": 117,
-          "homes": 427
+          "filed": 565,
+          "closed": 118,
+          "homes": 447
         },
         {
           "name": "新潟市",
           "kind": "city",
-          "filed": 43,
+          "filed": 46,
           "closed": 4,
-          "homes": 39
+          "homes": 42
         }
       ]
     },
     "神奈川県": {
       "prefecture": "神奈川県",
-      "filed": 1775,
-      "closed": 447,
-      "homes": 1328,
+      "filed": 1802,
+      "closed": 465,
+      "homes": 1337,
       "breakdown": [
         {
           "name": "神奈川県",
           "kind": "prefecture",
-          "filed": 729,
-          "closed": 184,
-          "homes": 545
+          "filed": 740,
+          "closed": 189,
+          "homes": 551
         },
         {
           "name": "横浜市",
           "kind": "city",
-          "filed": 473,
-          "closed": 124,
-          "homes": 349
+          "filed": 481,
+          "closed": 131,
+          "homes": 350
         },
         {
           "name": "横須賀市",
           "kind": "city",
-          "filed": 159,
+          "filed": 164,
           "closed": 15,
-          "homes": 144
+          "homes": 149
         },
         {
           "name": "川崎市",
           "kind": "city",
-          "filed": 184,
-          "closed": 71,
-          "homes": 113
+          "filed": 186,
+          "closed": 72,
+          "homes": 114
         },
         {
           "name": "藤沢市",
           "kind": "city",
           "filed": 135,
-          "closed": 35,
-          "homes": 100
+          "closed": 38,
+          "homes": 97
         },
         {
           "name": "茅ヶ崎市",
           "kind": "city",
           "filed": 59,
-          "closed": 10,
-          "homes": 49
+          "closed": 11,
+          "homes": 48
         },
         {
           "name": "相模原市",
           "kind": "city",
-          "filed": 36,
-          "closed": 8,
+          "filed": 37,
+          "closed": 9,
           "homes": 28
         }
       ]
     },
     "秋田県": {
       "prefecture": "秋田県",
-      "filed": 83,
+      "filed": 86,
       "closed": 12,
-      "homes": 71,
+      "homes": 74,
       "breakdown": [
         {
           "name": "秋田県",
           "kind": "prefecture",
-          "filed": 83,
+          "filed": 86,
           "closed": 12,
-          "homes": 71
+          "homes": 74
         }
       ]
     },
     "山形県": {
       "prefecture": "山形県",
-      "filed": 73,
-      "closed": 16,
-      "homes": 57,
+      "filed": 77,
+      "closed": 18,
+      "homes": 59,
       "breakdown": [
         {
           "name": "山形県",
           "kind": "prefecture",
-          "filed": 73,
-          "closed": 16,
-          "homes": 57
+          "filed": 77,
+          "closed": 18,
+          "homes": 59
         }
       ]
     },
     "福島県": {
       "prefecture": "福島県",
-      "filed": 188,
+      "filed": 194,
       "closed": 38,
-      "homes": 150,
+      "homes": 156,
       "breakdown": [
         {
           "name": "福島県",
           "kind": "prefecture",
-          "filed": 188,
+          "filed": 194,
           "closed": 38,
-          "homes": 150
+          "homes": 156
         }
       ]
     },
     "愛知県": {
       "prefecture": "愛知県",
-      "filed": 1616,
-      "closed": 561,
-      "homes": 1055,
+      "filed": 1689,
+      "closed": 591,
+      "homes": 1098,
       "breakdown": [
         {
           "name": "名古屋市",
           "kind": "city",
-          "filed": 1332,
-          "closed": 516,
-          "homes": 816
+          "filed": 1393,
+          "closed": 541,
+          "homes": 852
         },
         {
           "name": "愛知県",
           "kind": "prefecture",
-          "filed": 264,
-          "closed": 42,
-          "homes": 222
+          "filed": 275,
+          "closed": 47,
+          "homes": 228
         },
         {
           "name": "豊橋市",
@@ -451,90 +451,90 @@
         {
           "name": "一宮市",
           "kind": "city",
-          "filed": 8,
+          "filed": 9,
           "closed": 1,
-          "homes": 7
+          "homes": 8
         }
       ]
     },
     "茨城県": {
       "prefecture": "茨城県",
-      "filed": 329,
-      "closed": 60,
-      "homes": 269,
+      "filed": 345,
+      "closed": 62,
+      "homes": 283,
       "breakdown": [
         {
           "name": "茨城県",
           "kind": "prefecture",
-          "filed": 329,
-          "closed": 60,
-          "homes": 269
+          "filed": 345,
+          "closed": 62,
+          "homes": 283
         }
       ]
     },
     "京都府": {
       "prefecture": "京都府",
-      "filed": 2031,
-      "closed": 547,
-      "homes": 1484,
+      "filed": 2090,
+      "closed": 559,
+      "homes": 1531,
       "breakdown": [
         {
           "name": "京都市",
           "kind": "city",
-          "filed": 1878,
-          "closed": 518,
-          "homes": 1360
+          "filed": 1933,
+          "closed": 530,
+          "homes": 1403
         },
         {
           "name": "京都府",
           "kind": "prefecture",
-          "filed": 153,
+          "filed": 157,
           "closed": 29,
-          "homes": 124
+          "homes": 128
         }
       ]
     },
     "栃木県": {
       "prefecture": "栃木県",
-      "filed": 608,
-      "closed": 98,
-      "homes": 510,
+      "filed": 625,
+      "closed": 99,
+      "homes": 526,
       "breakdown": [
         {
           "name": "栃木県",
           "kind": "prefecture",
-          "filed": 608,
-          "closed": 98,
-          "homes": 510
+          "filed": 625,
+          "closed": 99,
+          "homes": 526
         }
       ]
     },
     "大阪府": {
       "prefecture": "大阪府",
-      "filed": 6739,
-      "closed": 4345,
-      "homes": 2394,
+      "filed": 6912,
+      "closed": 4479,
+      "homes": 2433,
       "breakdown": [
         {
           "name": "大阪市",
           "kind": "city",
-          "filed": 6267,
-          "closed": 4224,
-          "homes": 2043
+          "filed": 6435,
+          "closed": 4352,
+          "homes": 2083
         },
         {
           "name": "大阪府",
           "kind": "prefecture",
-          "filed": 316,
-          "closed": 75,
-          "homes": 241
+          "filed": 320,
+          "closed": 81,
+          "homes": 239
         },
         {
           "name": "堺市",
           "kind": "city",
-          "filed": 50,
+          "filed": 51,
           "closed": 14,
-          "homes": 36
+          "homes": 37
         },
         {
           "name": "枚方市",
@@ -575,67 +575,67 @@
     },
     "群馬県": {
       "prefecture": "群馬県",
-      "filed": 330,
-      "closed": 53,
-      "homes": 277,
+      "filed": 343,
+      "closed": 56,
+      "homes": 287,
       "breakdown": [
         {
           "name": "群馬県",
           "kind": "prefecture",
-          "filed": 330,
-          "closed": 53,
-          "homes": 277
+          "filed": 343,
+          "closed": 56,
+          "homes": 287
         }
       ]
     },
     "埼玉県": {
       "prefecture": "埼玉県",
-      "filed": 604,
-      "closed": 125,
-      "homes": 479,
+      "filed": 621,
+      "closed": 133,
+      "homes": 488,
       "breakdown": [
         {
           "name": "埼玉県",
           "kind": "prefecture",
-          "filed": 576,
-          "closed": 114,
-          "homes": 462
+          "filed": 593,
+          "closed": 120,
+          "homes": 473
         },
         {
           "name": "川口市",
           "kind": "city",
           "filed": 28,
-          "closed": 11,
-          "homes": 17
+          "closed": 13,
+          "homes": 15
         }
       ]
     },
     "兵庫県": {
       "prefecture": "兵庫県",
-      "filed": 407,
-      "closed": 81,
-      "homes": 326,
+      "filed": 433,
+      "closed": 82,
+      "homes": 351,
       "breakdown": [
         {
           "name": "神戸市",
           "kind": "city",
-          "filed": 245,
+          "filed": 262,
           "closed": 55,
-          "homes": 190
+          "homes": 207
         },
         {
           "name": "兵庫県",
           "kind": "prefecture",
-          "filed": 130,
-          "closed": 20,
-          "homes": 110
+          "filed": 136,
+          "closed": 21,
+          "homes": 115
         },
         {
           "name": "姫路市",
           "kind": "city",
-          "filed": 17,
+          "filed": 20,
           "closed": 2,
-          "homes": 15
+          "homes": 18
         },
         {
           "name": "尼崎市",
@@ -662,492 +662,492 @@
     },
     "千葉県": {
       "prefecture": "千葉県",
-      "filed": 1632,
-      "closed": 358,
-      "homes": 1274,
+      "filed": 1679,
+      "closed": 391,
+      "homes": 1288,
       "breakdown": [
         {
           "name": "千葉県",
           "kind": "prefecture",
-          "filed": 1632,
-          "closed": 358,
-          "homes": 1274
+          "filed": 1679,
+          "closed": 391,
+          "homes": 1288
         }
       ]
     },
     "岡山県": {
       "prefecture": "岡山県",
-      "filed": 222,
-      "closed": 57,
-      "homes": 165,
+      "filed": 230,
+      "closed": 59,
+      "homes": 171,
       "breakdown": [
         {
           "name": "岡山県",
           "kind": "prefecture",
-          "filed": 95,
-          "closed": 19,
-          "homes": 76
+          "filed": 101,
+          "closed": 20,
+          "homes": 81
         },
         {
           "name": "岡山市",
           "kind": "city",
-          "filed": 84,
+          "filed": 86,
           "closed": 23,
-          "homes": 61
+          "homes": 63
         },
         {
           "name": "倉敷市",
           "kind": "city",
           "filed": 43,
-          "closed": 15,
-          "homes": 28
+          "closed": 16,
+          "homes": 27
         }
       ]
     },
     "広島県": {
       "prefecture": "広島県",
-      "filed": 1013,
-      "closed": 438,
-      "homes": 575,
+      "filed": 1075,
+      "closed": 451,
+      "homes": 624,
       "breakdown": [
         {
           "name": "広島市",
           "kind": "city",
-          "filed": 708,
-          "closed": 381,
-          "homes": 327
+          "filed": 766,
+          "closed": 392,
+          "homes": 374
         },
         {
           "name": "広島県",
           "kind": "prefecture",
-          "filed": 305,
-          "closed": 57,
-          "homes": 248
+          "filed": 309,
+          "closed": 59,
+          "homes": 250
         }
       ]
     },
     "富山県": {
       "prefecture": "富山県",
-      "filed": 207,
+      "filed": 210,
       "closed": 22,
-      "homes": 185,
+      "homes": 188,
       "breakdown": [
         {
           "name": "富山県",
           "kind": "prefecture",
-          "filed": 207,
+          "filed": 210,
           "closed": 22,
-          "homes": 185
+          "homes": 188
         }
       ]
     },
     "石川県": {
       "prefecture": "石川県",
-      "filed": 164,
+      "filed": 168,
       "closed": 55,
-      "homes": 109,
+      "homes": 113,
       "breakdown": [
         {
           "name": "石川県",
           "kind": "prefecture",
-          "filed": 89,
+          "filed": 92,
           "closed": 21,
-          "homes": 68
+          "homes": 71
         },
         {
           "name": "金沢市",
           "kind": "city",
-          "filed": 75,
+          "filed": 76,
           "closed": 34,
-          "homes": 41
+          "homes": 42
         }
       ]
     },
     "福井県": {
       "prefecture": "福井県",
-      "filed": 91,
+      "filed": 100,
       "closed": 12,
-      "homes": 79,
+      "homes": 88,
       "breakdown": [
         {
           "name": "福井県",
           "kind": "prefecture",
-          "filed": 91,
+          "filed": 100,
           "closed": 12,
-          "homes": 79
+          "homes": 88
         }
       ]
     },
     "山梨県": {
       "prefecture": "山梨県",
-      "filed": 542,
-      "closed": 146,
-      "homes": 396,
+      "filed": 554,
+      "closed": 151,
+      "homes": 403,
       "breakdown": [
         {
           "name": "山梨県",
           "kind": "prefecture",
-          "filed": 542,
-          "closed": 146,
-          "homes": 396
+          "filed": 554,
+          "closed": 151,
+          "homes": 403
         }
       ]
     },
     "長野県": {
       "prefecture": "長野県",
-      "filed": 258,
+      "filed": 271,
       "closed": 62,
-      "homes": 196,
+      "homes": 209,
       "breakdown": [
         {
           "name": "長野県",
           "kind": "prefecture",
-          "filed": 258,
+          "filed": 271,
           "closed": 62,
-          "homes": 196
+          "homes": 209
         }
       ]
     },
     "岐阜県": {
       "prefecture": "岐阜県",
-      "filed": 422,
-      "closed": 76,
-      "homes": 346,
+      "filed": 434,
+      "closed": 82,
+      "homes": 352,
       "breakdown": [
         {
           "name": "岐阜県",
           "kind": "prefecture",
-          "filed": 422,
-          "closed": 76,
-          "homes": 346
+          "filed": 434,
+          "closed": 82,
+          "homes": 352
         }
       ]
     },
     "静岡県": {
       "prefecture": "静岡県",
-      "filed": 759,
-      "closed": 152,
-      "homes": 607,
+      "filed": 780,
+      "closed": 157,
+      "homes": 623,
       "breakdown": [
         {
           "name": "静岡県",
           "kind": "prefecture",
-          "filed": 759,
-          "closed": 152,
-          "homes": 607
+          "filed": 780,
+          "closed": 157,
+          "homes": 623
         }
       ]
     },
     "三重県": {
       "prefecture": "三重県",
-      "filed": 420,
-      "closed": 40,
-      "homes": 380,
+      "filed": 434,
+      "closed": 44,
+      "homes": 390,
       "breakdown": [
         {
           "name": "三重県",
           "kind": "prefecture",
-          "filed": 420,
-          "closed": 40,
-          "homes": 380
+          "filed": 434,
+          "closed": 44,
+          "homes": 390
         }
       ]
     },
     "滋賀県": {
       "prefecture": "滋賀県",
-      "filed": 329,
+      "filed": 340,
       "closed": 63,
-      "homes": 266,
+      "homes": 277,
       "breakdown": [
         {
           "name": "滋賀県",
           "kind": "prefecture",
-          "filed": 329,
+          "filed": 340,
           "closed": 63,
-          "homes": 266
+          "homes": 277
         }
       ]
     },
     "奈良県": {
       "prefecture": "奈良県",
-      "filed": 399,
-      "closed": 67,
-      "homes": 332,
+      "filed": 410,
+      "closed": 70,
+      "homes": 340,
       "breakdown": [
         {
           "name": "奈良県",
           "kind": "prefecture",
-          "filed": 295,
-          "closed": 46,
-          "homes": 249
+          "filed": 306,
+          "closed": 47,
+          "homes": 259
         },
         {
           "name": "奈良市",
           "kind": "city",
           "filed": 104,
-          "closed": 21,
-          "homes": 83
+          "closed": 23,
+          "homes": 81
         }
       ]
     },
     "和歌山県": {
       "prefecture": "和歌山県",
-      "filed": 596,
-      "closed": 215,
-      "homes": 381,
+      "filed": 624,
+      "closed": 265,
+      "homes": 359,
       "breakdown": [
         {
           "name": "和歌山県",
           "kind": "prefecture",
-          "filed": 596,
-          "closed": 215,
-          "homes": 381
+          "filed": 624,
+          "closed": 265,
+          "homes": 359
         }
       ]
     },
     "鳥取県": {
       "prefecture": "鳥取県",
-      "filed": 75,
+      "filed": 78,
       "closed": 13,
-      "homes": 62,
+      "homes": 65,
       "breakdown": [
         {
           "name": "鳥取県",
           "kind": "prefecture",
-          "filed": 47,
+          "filed": 49,
           "closed": 11,
-          "homes": 36
+          "homes": 38
         },
         {
           "name": "鳥取市",
           "kind": "city",
-          "filed": 28,
+          "filed": 29,
           "closed": 2,
-          "homes": 26
+          "homes": 27
         }
       ]
     },
     "島根県": {
       "prefecture": "島根県",
-      "filed": 117,
-      "closed": 33,
-      "homes": 84,
+      "filed": 119,
+      "closed": 34,
+      "homes": 85,
       "breakdown": [
         {
           "name": "島根県",
           "kind": "prefecture",
-          "filed": 117,
-          "closed": 33,
-          "homes": 84
+          "filed": 119,
+          "closed": 34,
+          "homes": 85
         }
       ]
     },
     "高知県": {
       "prefecture": "高知県",
-      "filed": 146,
-      "closed": 25,
-      "homes": 121,
+      "filed": 150,
+      "closed": 26,
+      "homes": 124,
       "breakdown": [
         {
           "name": "高知県",
           "kind": "prefecture",
-          "filed": 110,
+          "filed": 111,
           "closed": 19,
-          "homes": 91
+          "homes": 92
         },
         {
           "name": "高知市",
           "kind": "city",
-          "filed": 36,
-          "closed": 6,
-          "homes": 30
+          "filed": 39,
+          "closed": 7,
+          "homes": 32
         }
       ]
     },
     "沖縄県": {
       "prefecture": "沖縄県",
-      "filed": 2509,
-      "closed": 826,
-      "homes": 1683,
+      "filed": 2564,
+      "closed": 850,
+      "homes": 1714,
       "breakdown": [
         {
           "name": "沖縄県",
           "kind": "prefecture",
-          "filed": 1936,
-          "closed": 723,
-          "homes": 1213
+          "filed": 1990,
+          "closed": 747,
+          "homes": 1243
         },
         {
           "name": "那覇市",
           "kind": "city",
-          "filed": 573,
+          "filed": 574,
           "closed": 103,
-          "homes": 470
+          "homes": 471
         }
       ]
     },
     "山口県": {
       "prefecture": "山口県",
-      "filed": 216,
+      "filed": 226,
       "closed": 29,
-      "homes": 187,
+      "homes": 197,
       "breakdown": [
         {
           "name": "山口県",
           "kind": "prefecture",
-          "filed": 216,
+          "filed": 226,
           "closed": 29,
-          "homes": 187
+          "homes": 197
         }
       ]
     },
     "徳島県": {
       "prefecture": "徳島県",
-      "filed": 141,
+      "filed": 147,
       "closed": 29,
-      "homes": 112,
+      "homes": 118,
       "breakdown": [
         {
           "name": "徳島県",
           "kind": "prefecture",
-          "filed": 141,
+          "filed": 147,
           "closed": 29,
-          "homes": 112
+          "homes": 118
         }
       ]
     },
     "香川県": {
       "prefecture": "香川県",
-      "filed": 289,
-      "closed": 56,
-      "homes": 233,
+      "filed": 302,
+      "closed": 61,
+      "homes": 241,
       "breakdown": [
         {
           "name": "香川県",
           "kind": "prefecture",
-          "filed": 289,
-          "closed": 56,
-          "homes": 233
+          "filed": 302,
+          "closed": 61,
+          "homes": 241
         }
       ]
     },
     "愛媛県": {
       "prefecture": "愛媛県",
-      "filed": 358,
-      "closed": 57,
-      "homes": 301,
+      "filed": 376,
+      "closed": 58,
+      "homes": 318,
       "breakdown": [
         {
           "name": "愛媛県",
           "kind": "prefecture",
-          "filed": 358,
-          "closed": 57,
-          "homes": 301
+          "filed": 376,
+          "closed": 58,
+          "homes": 318
         }
       ]
     },
     "福岡県": {
       "prefecture": "福岡県",
-      "filed": 3326,
-      "closed": 1376,
-      "homes": 1950,
+      "filed": 3445,
+      "closed": 1388,
+      "homes": 2057,
       "breakdown": [
         {
           "name": "福岡県",
           "kind": "prefecture",
-          "filed": 3326,
-          "closed": 1376,
-          "homes": 1950
+          "filed": 3445,
+          "closed": 1388,
+          "homes": 2057
         }
       ]
     },
     "佐賀県": {
       "prefecture": "佐賀県",
-      "filed": 108,
+      "filed": 120,
       "closed": 16,
-      "homes": 92,
+      "homes": 104,
       "breakdown": [
         {
           "name": "佐賀県",
           "kind": "prefecture",
-          "filed": 108,
+          "filed": 120,
           "closed": 16,
-          "homes": 92
+          "homes": 104
         }
       ]
     },
     "長崎県": {
       "prefecture": "長崎県",
-      "filed": 280,
-      "closed": 65,
-      "homes": 215,
+      "filed": 294,
+      "closed": 67,
+      "homes": 227,
       "breakdown": [
         {
           "name": "長崎県",
           "kind": "prefecture",
-          "filed": 280,
-          "closed": 65,
-          "homes": 215
+          "filed": 294,
+          "closed": 67,
+          "homes": 227
         }
       ]
     },
     "熊本県": {
       "prefecture": "熊本県",
-      "filed": 401,
-      "closed": 75,
-      "homes": 326,
+      "filed": 413,
+      "closed": 79,
+      "homes": 334,
       "breakdown": [
         {
           "name": "熊本県",
           "kind": "prefecture",
-          "filed": 401,
-          "closed": 75,
-          "homes": 326
+          "filed": 413,
+          "closed": 79,
+          "homes": 334
         }
       ]
     },
     "大分県": {
       "prefecture": "大分県",
-      "filed": 202,
-      "closed": 58,
-      "homes": 144,
+      "filed": 213,
+      "closed": 64,
+      "homes": 149,
       "breakdown": [
         {
           "name": "大分県",
           "kind": "prefecture",
-          "filed": 202,
-          "closed": 58,
-          "homes": 144
+          "filed": 213,
+          "closed": 64,
+          "homes": 149
         }
       ]
     },
     "宮崎県": {
       "prefecture": "宮崎県",
-      "filed": 252,
-      "closed": 32,
-      "homes": 220,
+      "filed": 261,
+      "closed": 33,
+      "homes": 228,
       "breakdown": [
         {
           "name": "宮崎県",
           "kind": "prefecture",
-          "filed": 252,
-          "closed": 32,
-          "homes": 220
+          "filed": 261,
+          "closed": 33,
+          "homes": 228
         }
       ]
     },
     "鹿児島県": {
       "prefecture": "鹿児島県",
-      "filed": 271,
+      "filed": 290,
       "closed": 56,
-      "homes": 215,
+      "homes": 234,
       "breakdown": [
         {
           "name": "鹿児島県",
           "kind": "prefecture",
-          "filed": 271,
+          "filed": 290,
           "closed": 56,
-          "homes": 215
+          "homes": 234
         }
       ]
     }
