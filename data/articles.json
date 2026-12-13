@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12",
-  "count": 403,
+  "updatedAt": "2026-12-13",
+  "count": 406,
   "items": [
     {
       "id": "uehxvj",
@@ -22,35 +22,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/d4f9ee1469015e56c371e64a68300b875e5dde9a/images/000",
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4xR2aATehpu3Q9uaLfA4FvlFyv9borm94-y7GHnvHD3s4Q5010p5Vf30fDCcDtMBC_qK1uz6wv_-z7POB7sQfakma4j6vbKn3i7NABENZOWL"
-    },
-    {
-      "id": "pk16e2",
-      "title": "フラット35で30億円超の不適正利用が発覚…民泊・店舗などへの転用64件、住宅ローン市場と不動産投資に潜むリスク",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QLTd4cDRWalM0WlFxR3FSSDV6aFk2cnE4ODlfbzNjWGtJQWtOLXNpUUhDb1JPVWtOM2dmYlVkN3BlcmZBczFtUG0xUlEtWEduYWo2M3pvcUZhdzN4TXhUU3ZET3lnemRlNDYyckdQZTlYU0M3WWU0RUhxNUhlZTA?oc=5",
-      "publishedAt": "2026-12-11",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-11",
-      "articleUrl": "https://news.yahoo.co.jp/articles/0584d4aa29ce744681737bc6fdad757f5684716a",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00084622-gonline-000-1-view.jpg?exp=10800"
     },
     {
       "id": "nn9ifu",
@@ -72,10 +47,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.yahoo.co.jp/articles/38cd834a776e8e1d5fcc70109be030a34c822c4a",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000054-san-000-2-view.jpg?exp=10800"
+    },
+    {
+      "id": "6vlen3",
+      "title": "フラット35で30億円超の不適正利用が発覚…民泊・店舗などへの転用64件、住宅ローン市場と不動産投資に潜むリスク",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzREamVKdWxJNUtOaGs3Q2J5ZUxYeEhiclFSYUh6UUVYcFk3M1haWHlUWFU1amVyMi1lOGtpTVJ4azk1TkVfcTNWcDJHLVdoX3Z6c1c1WnYwMWc0VC01ZGF1eHhaMjVIY2lPdTllMWdMWWtud0ZER2JoLTN1OEt2b2RkTjk1QTU3?oc=5",
+      "publishedAt": "2026-12-11",
+      "sourceId": "google-news",
+      "sourceName": "Yahoo!ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.yahoo.co.jp/articles/0584d4aa29ce744681737bc6fdad757f5684716a?page"
     },
     {
       "id": "1ol4odu",
@@ -97,7 +96,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1mavy6n",
@@ -119,7 +118,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.asahi.com/articles/ASVDC265QVDCOXIE020M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261211002657_comm.jpg"
@@ -144,7 +143,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://yasashii.asahi.com/articles/article_0019739.html",
       "image": "https://yasashii.asahi.com/assets/entry-19739-og_image.webp"
@@ -169,7 +168,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://s.mxtv.jp/mxnews/amp/mxnews_11x7pwwhbj293s8a3.html"
     },
@@ -193,7 +192,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.yomiuri.co.jp/national/20261210-GYT1T00199/",
       "image": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00200-1.jpg?type=ogp"
@@ -218,7 +217,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.yahoo.co.jp/articles/d6d94a86ee26b68009fb26139a477c3b6807c2f1/images/000",
       "image": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png"
@@ -243,7 +242,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://net.keizaikai.co.jp/archives/3543",
       "image": "https://prd-cdn-keizaikai.storage.googleapis.com/images/LtghYVryEvtdoseJKrLpCilmdTuikpht/fa2bef7d-cdec-4f50-9d0b-df402857b4fe.jpg"
@@ -268,7 +267,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.yahoo.co.jp/articles/02daeb5a40257e1c5260e02a9c886662038706c0",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800"
@@ -293,7 +292,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10"
     },
     {
@@ -316,32 +315,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "bv233w",
-      "title": "千葉：民泊規制県が指針改正へ 迷惑行為 営業停止命令可能に：地域ニュース",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TV0w3OXhSWnRvdlM5NHBURVNNa2tyZU9Yc1FWcXVKdmN1LWx4WGxDR1JPckpLZXc5NE1OUU52R0NpLUsxc01CUkVES0dSdFN5SUFRclNMa2tpcE9xbWNNcEhiVlVtTmJuZ3hEYmxYNTk?oc=5",
-      "publishedAt": "2026-12-09",
-      "sourceId": "google-news",
-      "sourceName": "読売新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "law",
-        "name": "法改正"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-10",
-      "articleUrl": "https://www.yomiuri.co.jp/local/chiba/news/20261210-GYTNT00085/",
-      "image": "https://www.yomiuri.co.jp/media/2025/07/12chiiba1600.jpg"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1r9t1to",
@@ -351,7 +325,7 @@
       "sourceId": "google-news",
       "sourceName": "港区",
       "via": "報道各社（Google ニュース経由）",
-      "isPrimary": true,
+      "isPrimary": false,
       "areas": [
         "東京都"
       ],
@@ -366,37 +340,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.city.minato.tokyo.jp/kankyoueiseishidou/syukuhakusisetuikenbosyuu.html",
       "image": "https://www.city.minato.tokyo.jp/shared/images/sns/summary_large_image.png"
     },
     {
-      "id": "1dcfu0x",
-      "title": "変貌する人情の街「大阪・西成」中国出身者による開発で急増する特区民泊…生まれる賑わいと追われる住民【報道特集】",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zcW1Jc1RnT3BoSTFWUW1GNHEySXA2NzZxVENwbDJhYUNkZ0p5d1pCSWdESUZJSjRjZmQ3LUtKVTMxcm8xUjlLX2I1R1BQX0VwY3Bjcl9QRk9fTVVqNWVj?oc=5",
+      "id": "11sycxf",
+      "title": "９月の宿泊業売上高は前年比11％増加 25ヵ月連続増－サービス産業動態統計調査",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PZGJlOEJNTERVc2JkczlEVFhJckVLSGJKcjN0OEtDZXRUV0hnT1prRjd6RWlRYTRhUnBJYklsXzhZSGJqN0ZRV3paRElCZno3V0pIaA?oc=5",
       "publishedAt": "2026-12-09",
       "sourceId": "google-news",
-      "sourceName": "TBS NEWS DIG",
+      "sourceName": "観光経済新聞",
       "via": "報道各社（Google ニュース経由）",
       "isPrimary": false,
       "areas": [
-        "大阪府"
+        "全国"
       ],
       "category": {
-        "id": "industry",
-        "name": "業界動向"
+        "id": "market",
+        "name": "市場データ"
       },
-      "businessTypes": [
-        "特区民泊"
-      ],
+      "businessTypes": [],
       "score": 3,
       "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-11",
-      "articleUrl": "https://newsdig.tbs.co.jp/articles/gallery/2871737",
-      "image": "https://newsdig.ismcdn.jp/mwimgs/6/7/1200w/img_67a55885cf8f58da560d18c7c49afc34285382.jpg"
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.kankokeizai.com/2612091800kks/"
     },
     {
       "id": "1iwtoqw",
@@ -418,35 +389,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://www.asahi.com/articles/ASVD741HKVD7UJHB006M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261207004261_comm.jpg"
-    },
-    {
-      "id": "1f68m3u",
-      "title": "不動産を「買わずに借りる」民泊運営を、元外銀トレーダーが解説 新刊『少額からできる新時代の不動産投資 民泊の教科書』発売",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5RjViYUVKdVpWa01OX0FCUE9SRzk0QnFkQ21lLUlsTHJnUWRtT2FFWUctZF82Sl9kMlJsVllCbEJaUXpHbVpxaWZ5d3drZkE?oc=5",
-      "publishedAt": "2026-12-08",
-      "sourceId": "google-news",
-      "sourceName": "Newscast",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://newscast.jp/smart/news/7640775",
-      "image": "https://www.atpress.ne.jp/attachments/DxjkHjNZsRzdMVfbLE5Y.jpg"
     },
     {
       "id": "140rjn4",
@@ -468,7 +414,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/b811055fc0041adf26f3560cf9d1c8cc14104c15",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00084035-asahibcv-000-1-thumb.jpg?exp=10800"
@@ -493,35 +439,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1840262",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/6/1200wm/img_06102f415fb7ef8f2357efb76e35104c704992.jpg"
-    },
-    {
-      "id": "jjluwc",
-      "title": "民泊事業者の規制強化へ 千葉県、営業許可取り消し視野 年度内にも指針改正",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZTUc5RFRUNXhLTnlyYmJrMzFvR1d2LWVaM0ZjTmFaRk1FMDZ1OGRYekVSbEtJaDVxMXRubHJIblhjdDJvbU4tZ1FacDFDQkR4YV93bjZnbE4?oc=5",
-      "publishedAt": "2026-12-07",
-      "sourceId": "google-news",
-      "sourceName": "千葉日報オンライン",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "千葉県"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-09",
-      "articleUrl": "https://www.chibanippo.co.jp/articles/1703048",
-      "image": "https://www.chibanippo.co.jp/sites/default/files/image/202612/20261208kenchoh.jpg"
     },
     {
       "id": "cmh3u6",
@@ -543,7 +464,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://news.yahoo.co.jp/articles/5196861d94c2ec68f52607d948359412ddbdf43c",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00097486-mbsnews-000-2-thumb.jpg?exp=10800"
@@ -568,7 +489,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://iida.keizai.biz/headline/2147/",
       "image": "https://images.keizai.biz/iida_keizai/headline/1796634723_photo.jpg"
@@ -595,7 +516,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1840330",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/9/9/1200wm/img_99458e405e420fb9befeaee7954998481167644.jpg"
@@ -620,10 +541,35 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.hokkaido-np.co.jp/article/1422319/",
       "image": "https://static.hokkaido-np.co.jp/image/article/size1/1/7/7/8/17781b3600cee9827a91446dabdd7b88_1.webp?20261208154820"
+    },
+    {
+      "id": "1cto5k4",
+      "title": "飯田に新築の一棟貸し民泊「青い家」 観光の拠点に、地元客の利用も (みんなの経済新聞ネットワーク)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlE4R215LTUzR2lfYWItVEF2VlZramljQnJwVUFITVNkdXkyaHkwSElCMjcxMktOLUFVZTkzWFZwRzRtOEZPSEVqeVNqQkFBdFRZcUhNenBGRTBjc0Vka0tHUlFFOWxZM1ZCOUpkYmdPYllNOEhjV2RMUkg0a0tDeHJkYVZuVWVmU1hmVFRn?oc=5",
+      "publishedAt": "2026-12-07",
+      "sourceId": "google-news",
+      "sourceName": "Yahoo!ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.yahoo.co.jp/articles/53ac2874ca398b71ab6d4f70b6ea5cff7b45c949/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ49hC0R-b0I51863_4BPaYNJxfQdx78w7hlBwzs3bx9H7r_cF9sQoSA1WlqSmYnn0BwKuMZ0pJA1WvkvZn27obm6zUYCfOunTcaPs370PK7GP4qfw-i6UOIdRWygQlGHKug=="
     },
     {
       "id": "18xgmom",
@@ -645,10 +591,35 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://newsdig.tbs.co.jp/articles/-/3140512",
       "image": "https://newsdig.ismcdn.jp/mwimgs/c/a/1200w/img_caa5d56174b87afebfd4ecd089925315664604.jpg"
+    },
+    {
+      "id": "1678967",
+      "title": "「住民の安心」か「伝統家屋の保全」か 「守れない条例案を出さないで」京都市の民泊“常駐義務付け”案に事業者が困惑 市民の苦情受け規制検討も…町家消失が加速?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSEsxanBZWjI1X3VJQWpxZFZCWWhGZFVwOENwaUoxVHdXbXVxSmdZa2lKRlF5aEM5VVRlalVNd0ZQRTY2aXBXbHhZdDU3SHhiM0oycEpkQ0c3M3NjS3ViSkl4eVBkT1djWW9MWkJhSGllNkRWUFQtcENFMkdyUEtkWHRKa1I3ZS1GZWZoVGZR?oc=5",
+      "publishedAt": "2026-12-07",
+      "sourceId": "google-news",
+      "sourceName": "Yahoo!ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "京都府"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.yahoo.co.jp/articles/d1cd223650458e449a485f0d0cf661b586f68de7/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4yjgTAdM_Z5oEGKB532kItRSsotAOFgZ_VgmwUO0uXwbCKvyCUM6prmC5lrvlgaafWUX5HOESO7chaNkhuZN3iLIQzxhxWpe0CFAnvQrOhUGmTKe2FDolFxMDO7ztP-9ag=="
     },
     {
       "id": "15rcf1j",
@@ -670,7 +641,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.shimotsuke.co.jp/articles/-/1473013",
       "image": "https://soon.ismcdn.jp/mwimgs/8/6/1200wm/img_86c3550fb72a096f48358746b2f0caf325729.jpg"
@@ -695,7 +666,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.shimotsuke.co.jp/articles/-/1472653",
       "image": "https://soon.ismcdn.jp/mwimgs/e/8/1200wm/img_e836c2f76046ae4d7cc8aa451ccadfe121923.jpg"
@@ -720,7 +691,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.niigata-nippo.co.jp/articles/-/956148",
       "image": "https://niigata-nippo.ismcdn.jp/mwimgs/7/8/1200m/img_782fed4a663b8923338400533cc8586c93092.jpg?rd=202611051124"
@@ -745,17 +716,17 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.rakumachi.jp/news/practical/411276"
     },
     {
-      "id": "19f555i",
-      "title": "熊本の民泊避難、計500泊超 能登地震機に無償提供が拡大（共同通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTGNfV291UHlIanhvVHR0MHNGeWZMZTRQYzhWcVZaV0NHUVkxa1lzckNCMDJxQlVJU3NyOW4xOWpuNmhqZ3lQc0RGMG9yZkp3V3VpZHdsa1d0V2QzdXpDT3V0QXpJN1BmdnlabUlPcFVLQTJvMWVkeE1SYWN6OW8?oc=5",
+      "id": "1lg7xl",
+      "title": "熊本の民泊避難、計500泊超 能登地震機に無償提供が拡大",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZRWlhUWRxM2h6Rjl4WVpnU3prSHI0U1I5VFdKVXN3dHIydWxfOVBVTTloQXc4MUpfekpQb28tT2phcnZaLU5MSE42SQ?oc=5",
       "publishedAt": "2026-12-06",
       "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
+      "sourceName": "47NEWS",
       "via": "報道各社（Google ニュース経由）",
       "isPrimary": false,
       "areas": [
@@ -768,11 +739,36 @@
       "businessTypes": [],
       "score": 3,
       "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://news.yahoo.co.jp/articles/e16734f13ac7ecaf2ba0f39c8855c2f3c031094c",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000045-kyodonews-000-4-view.jpg?exp=10800"
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.47news.jp/15338025.html",
+      "image": "https://img.cf.47news.jp/public/photo/673e8936c233dd5aad0e8881876cccb6/photo.jpg"
+    },
+    {
+      "id": "1skh8kb",
+      "title": "［よろず支援拠点 カルテ＠沖縄］CASE606 アパートの一部民泊で貸したい 誘客に海外サイト駆使",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wV3VyWFVtX2JzYmVYNFc0RTRlclJ5akh4d2JmU0FSczdYcEZGY3F4aTBVdHFxTk5Ic1VYOG5PNm1FdFRPTzB1eGZqUVB5WFM3YlFJS19zWDBjWEE3dVE?oc=5",
+      "publishedAt": "2026-12-05",
+      "sourceId": "google-news",
+      "sourceName": "沖縄タイムス社",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "沖縄県"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.okinawatimes.co.jp/articles/-/1982006",
+      "image": "https://oki.ismcdn.jp/mwimgs/5/6/1200wm/img_5630cbf4ebdcc5a01ef9ed18d5599bb5173180.jpg"
     },
     {
       "id": "1hxip79",
@@ -796,7 +792,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05"
     },
     {
@@ -819,7 +815,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.city.ota.tokyo.jp/seikatsu/hoken/minpaku/hyoushiki.html",
       "image": "https://www.city.ota.tokyo.jp/images/ogp.png"
@@ -844,10 +840,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://www.shimotsuke.co.jp/articles/-/1470765",
       "image": "https://soon.ismcdn.jp/mwimgs/0/5/1200wm/img_05031bdcabcd44520aa9d863366624242889724.jpg"
+    },
+    {
+      "id": "1ksy6iy",
+      "title": "F1取材でオランダへ！ ホテル高騰で選んだ民泊は「独自ルール」でもはや修行だった【みどり独乙通信】（WEB CARTOP）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRmt3OG1nTE5KTmFqaXAtdEJaa2E3MDNfOHQyeUdWUTViNHRKLThvenBoVDVwM1VKNkUtT3VvS181MHh6Q2NBbmtVZWQxSUNHNWt3ZlVfVmI2M1VPRkdvVUhHcjNYYzdMajl0OHlrRS03N3ZfRzQzTW5nLVZvS3c?oc=5",
+      "publishedAt": "2026-12-03",
+      "sourceId": "google-news",
+      "sourceName": "Yahoo!ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.yahoo.co.jp/articles/e22b20460c9c1e6ae5b0df71a909ff90ac2f5047"
     },
     {
       "id": "lxxzyd",
@@ -869,7 +889,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://s.mxtv.jp/tokyomxplus/mx/article/202612021010/",
       "image": "https://s.mxtv.jp/tokyomxplus/mx/public/article/mainVisual/olm79h9q4w1ay07ws5vd4k0v3jzi8t.jpg"
@@ -894,7 +914,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://news.yahoo.co.jp/articles/d12bb5e204f86376f3e258bc8225ca4e49cb5c08",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010001-tokyomxv-000-1-thumb.jpg?exp=10800"
@@ -919,7 +939,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.yahoo.co.jp/articles/69efc4904db73a69ee54fd16e166d1602c8f207d",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000058-san-000-1-view.jpg?exp=10800"
@@ -944,7 +964,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.tokyo-np.co.jp/article/532320",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/4/f/5/5/4f55d2defc9450c77b0919c4af6d93b0_1.jpg"
@@ -969,7 +989,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-02",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://news.yahoo.co.jp/articles/9721f3dffaaf439d9271edf6b211aa3da390d13e",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000022-ann-000-4-view.jpg?exp=10800"
@@ -994,7 +1014,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01"
     },
     {
@@ -1017,7 +1037,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-02",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1834874",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/9/1200wm/img_09efc80739d20a3c76efd268562f06621313830.jpg"
@@ -1042,33 +1062,8 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-02",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02"
-    },
-    {
-      "id": "926j6o",
-      "title": "東京都が民泊規制条例を検討 武蔵野市や三鷹市など23区以外の多くの市町村では都が所管",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNFZXVG9mMGMtQm9iN0Y4Smp2VHQyRWtQeWF6NUZzcXBTNkV4a1hKWTItN3NIVnFMMzY4OWNqRld2OTB3T1FnU0JNYjZod0JtaFBTeTNjWVVnNERuRjlKak9SRmxTNWhuSnY0UDBGMV9TbExybzhvZ0tWZzhIaFE?oc=5",
-      "publishedAt": "2026-12-01",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-05",
-      "articleUrl": "https://news.yahoo.co.jp/articles/e51041cd9118d44162599a39d9364d3cd960efad",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-01263198-fnn-000-1-view.jpg?exp=10800"
     },
     {
       "id": "2n3ujv",
@@ -1092,8 +1087,33 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01"
+    },
+    {
+      "id": "1ybtm75",
+      "title": "東京都が民泊の規制強化に向けた条例の制定を検討 相次ぐトラブル受け",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNbERSSWNGZnJvX3J2bDlwNDYxWkpPanE1cEJXTGhORE93akR4cnZLd2ZYSG55bnhVajM3aFlKMW5kajFaREtuX2g2bFVyMmRRYW5VclV3?oc=5",
+      "publishedAt": "2026-12-01",
+      "sourceId": "google-news",
+      "sourceName": "KSBニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.ksb.co.jp/ann/article/17093843",
+      "image": "https://news.tv-asahi.co.jp/articles_img/000551800_640.jpg"
     },
     {
       "id": "1xp245r",
@@ -1115,7 +1135,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.ntv.co.jp/category/society/42ca42886a074177aba9bb8dedd98a39",
       "image": "https://news.ntv.co.jp/gimage/n24/articles/2009ce9ed30f4c82b1348bf6a32b20ba/cb93687ecb32a28390f6891537aff9c50654e380e0c77136d7e8156c48823bec.jpg?w=1200"
@@ -1142,7 +1162,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://www.sangyo-rodo.metro.tokyo.lg.jp/application/tourism/minpaku/kyoukagekkan",
       "image": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/38293353/45662775/ogp.png/5ba2b9a7-5817-50f2-c74f-de55039dec13?version=1.0&amp;t=1721975923777&amp;imagePreview=1"
@@ -1167,7 +1187,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.kab.co.jp/news/article/17097360",
       "image": "https://news.tv-asahi.co.jp/articles_img/000551998_640.jpg"
@@ -1192,7 +1212,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.yahoo.co.jp/articles/9721f3dffaaf439d9271edf6b211aa3da390d13e/images/000",
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ40ZNA5Dzq2o7AdkQyrr3mKB59xn2akMQa8UJfG6RTAvkiSpmMqq3Lzu0GcbmMh0ATBqsepMM8H4MpGbI_bgyrbShnztrig0BvAOYd89-WldC"
@@ -1217,7 +1237,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/b541647b0d7359d5449599ac5d38e39125293ed6",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000043-mai-000-1-view.jpg?exp=10800"
@@ -1242,7 +1262,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-07",
       "articleUrl": "https://news.yahoo.co.jp/articles/19a59fa7f06cef4941a3e0de12a0033b81426a8a",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-02193569-sspa-000-1-view.jpg?exp=10800"
@@ -1269,7 +1289,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "dy56x7",
@@ -1291,7 +1311,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-07",
       "articleUrl": "https://news.yahoo.co.jp/articles/bdcb9f3238b7f17d29ccd88dc7e2a25b84629bf7",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000052-mai-000-1-view.jpg?exp=10800"
@@ -1316,7 +1336,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://news.yahoo.co.jp/articles/bdcb9f3238b7f17d29ccd88dc7e2a25b84629bf7/images/000",
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26hjHb9TuCqsXQ2jE1n4RuF0axiXGfcBO-U1Ua4T0b9DIL7tQ5w6xuR7ApqdPv1lri2rvIPu7_Dta7x9izlvBRWyBuLsWHwBXGLQQG3Q5ZW02"
@@ -1341,7 +1361,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC302TV0Q6A131C2000000/"
     },
@@ -1365,7 +1385,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-06",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.tokyo-np.co.jp/article/531750",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/f/2/4/8/f248399f9d401ceb408f9a55aa37ca89_1.jpg"
@@ -1390,7 +1410,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://news.yahoo.co.jp/articles/19a59fa7f06cef4941a3e0de12a0033b81426a8a/images/000",
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26q5R69N6RMgwj4rQao3GUMixb18WwoOZmrghI7gXVVDfx0Zao1fFfCjpzTVxQp2Hutydmdl2AQOHE1ae3CyAzrEuqEA-gHKwxdXs8lHZ82Jv"
@@ -1415,7 +1435,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.shimotsuke.co.jp/articles/-/1468968",
       "image": "https://soon.ismcdn.jp/mwimgs/8/c/1200wm/img_8c3e48e6ebf133c908922a48cdef9dc127398.jpg"
@@ -1442,7 +1462,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "zzw7uy",
@@ -1466,7 +1486,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "tlygtm",
@@ -1488,59 +1508,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-30",
       "articleUrl": "https://news.yahoo.co.jp/articles/eb06ece6d9c85124d8fde77f937c511c7218569d",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00361083-hintpot-000-3-view.jpg?exp=10800"
-    },
-    {
-      "id": "9oh78z",
-      "title": "千葉・一宮でトラブル相次ぐ民泊の規制、県の慎重姿勢に変化の兆し (朝日新聞)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWlyM0lFaGkxeklMMnphWWZPZ29xT3F2ZHgwUVpxdGpnclhQakFfSTM3d2IxU1hnek5OSHFRSFp2NllfZ1R1bkhZaFdCQWx3WXkzS2IzVW4zcmQ2TWJyQTNQSkkwY0ppdndKMjBOd2VYN1RCWDAxSG1DV2NnUlN3UDlBMlUxcE9JeDh2TXNn?oc=5",
-      "publishedAt": "2026-11-28",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://news.yahoo.co.jp/articles/12db4eb18749d7223bcc54844fd3395e1bb1af56/images/000"
-    },
-    {
-      "id": "9buhpn",
-      "title": "千葉・一宮でトラブル相次ぐ民泊の規制、県の慎重姿勢に変化の兆し（朝日新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dk9BUEQwRlBfeHJxTVhGWkstWmd1U0NuVEdycTdUTFpBVHAxV1k1RnBHQXdfRHJuZllJVHVkZkhWTDBkU09HWGhickdUbjRZd0ZtUUR6ZEdmOEJnb1ZHbEd5Qll1RnVVRjl2MXVLcHZwVW9Ya3RQQjRtMWdtRDg?oc=5",
-      "publishedAt": "2026-11-28",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-11-30",
-      "articleUrl": "https://news.yahoo.co.jp/articles/12db4eb18749d7223bcc54844fd3395e1bb1af56",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000072-asahi-000-1-view.jpg?exp=10800"
     },
     {
       "id": "3n2p4",
@@ -1564,7 +1535,32 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-29",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
+    },
+    {
+      "id": "12kkcil",
+      "title": "千葉・一宮でトラブル相次ぐ民泊の規制、県の慎重姿勢に変化の兆し [千葉県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQTTJDOGxnVF9Vcjl6aV9ZY1pJNnVHa0FjREl6NEFaaXVKMmRVRWVJeTd5dG4yajNXWFowRWRYMTdXcnpkTWJGRjRNUG1CZFdlN1FqSk93Q1dSQkJ5SlVkc2s2NVIwcUU?oc=5",
+      "publishedAt": "2026-11-28",
+      "sourceId": "google-news",
+      "sourceName": "朝日新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "千葉県"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.asahi.com/articles/ASVCW3STWVCWUDCB001M.html",
+      "image": "https://imgopt.asahi.com/ogp/AS20261127004652_comm.jpg"
     },
     {
       "id": "8i47i7",
@@ -1586,35 +1582,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://diamond.jp/articles/-/404294",
       "image": "https://dol.ismcdn.jp/mwimgs/d/2/-/img_d21be57c3c5ee362df7642dcc5b16d12349848.jpg"
-    },
-    {
-      "id": "1f5q62k",
-      "title": "日本を狙う「窃盗ツーリズム」、浅草の民泊に滞在した訪日外国人容疑者が明かした実態とは（ダイヤモンド・オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tT1QyMTlPR0ZwT0NpYkpBOEtLcHBYR19wZElVRDRHZGduZ210OWZoalh1c3RhNkM0Q3lPTHh2RVZKdDlpcV9yOXdia1hCeXlBMFBIZGx0ajJwSHZwNGRuU0lqSXl5M0d0MWc4UjB3Sjd1MnQ2cU1DRkFOOGFqcms?oc=5",
-      "publishedAt": "2026-11-27",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-11-28",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-11-28",
-      "articleUrl": "https://news.yahoo.co.jp/articles/aeb41e815dab2e8da77826a116398cf5005b1da7",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00404111-diamond-000-1-view.jpg?exp=10800"
     },
     {
       "id": "1dvav5s",
@@ -1636,35 +1607,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.kyodo.co.jp/pr/2026-11-27_4052520/",
       "image": "https://d17gj49471obkc.cloudfront.net/kyodopress_cms/wp-content/uploads/2026/11/prw_OI3im_zypl4qa1-430x323.jpg"
-    },
-    {
-      "id": "tivus2",
-      "title": "東京・北区が民泊9事業者28施設に初の業務改善命令を発出、報告書の提出なし（産経新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMGpldFVZSUoxR1pxd0VaQURzckxRMVI4eEU0QWFvRnRUc2Y2Q0gzbmhDbENTR1Z3bURfNXBIZkpkRjBUNTNHaVd0cXYxeVNzeHR3WEdVYlAxOTFab21RcjNiMFJZYUVLajlXR3RDcW5aaERaeDFsQlNYV0d3SlU?oc=5",
-      "publishedAt": "2026-11-26",
-      "sourceId": "google-news",
-      "sourceName": "Yahoo!ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-11-27",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-11-27",
-      "articleUrl": "https://news.yahoo.co.jp/articles/58198e6c6fabfbc55588a8a9258341a85a61e2a7",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000088-san-000-1-view.jpg?exp=10800"
     },
     {
       "id": "1yb3631",
@@ -1686,7 +1632,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "s9rc8f",
@@ -1708,10 +1654,37 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-26",
       "articleUrl": "https://news.yahoo.co.jp/expert/articles/f13a933adb0337ede9fe0c9fd48f6c5c83f64b53",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/takashikiso/02774540/title-1795637340252.jpeg?exp=10800"
+    },
+    {
+      "id": "ocxxkl",
+      "title": "【東京都北区】区内で住宅宿泊事業を行う事業者に対し、北区で初となる業務改善命令を発出",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sU2tvVTN2LUJIcXdsbC1feVNUNnQ3VDI3TnZjclp5YThLTHhGaTBVUmstMVBfazJKbkxpQ25YNC1yX2F5elFiMjE2dktWdjA?oc=5",
+      "publishedAt": "2026-11-25",
+      "sourceId": "google-news",
+      "sourceName": "Newscast",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "住宅宿泊事業"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://newscast.jp/smart/news/6746187",
+      "image": "https://www.atpress.ne.jp/attachments/noimage.png"
     },
     {
       "id": "6yr3uh",
@@ -1733,7 +1706,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-26",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC255370V21C26A1000000/"
     },
@@ -1757,7 +1730,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://www.asahi.com/articles/DA3S16594833.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261125000065_comm.jpg"
@@ -1782,7 +1755,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.hokkoku.co.jp/articles/-/2299415",
       "image": "https://hokkoku.ismcdn.jp/mwimgs/6/6/1200wm/img_66585e5148a344cda7f076ae13375814205988.jpg"
@@ -1807,7 +1780,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1uku6s9",
@@ -1829,7 +1802,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "13hzpzz",
@@ -1851,7 +1824,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-25",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-25",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUC19BVW0Z11C26A1000000/"
     },
@@ -1877,35 +1850,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://www.rakumachi.jp/syuuekibukken/kansai/kyoto/dim1009/3805965/show.html"
-    },
-    {
-      "id": "1m8wc2u",
-      "title": "今年の秋は民泊・旅館業規制ラッシュ！？オワコン民泊の今後の動きはどうなる！？",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9namE3XzJ1Z2RTVjNUaXY5YjRYeUYzTDVIcEVQV0ptdHBCTDJIWEhreEJHN2dzZ24wbmk1YjQxUHZpUW1mTnAzY3FRWXd5SVRsZWhaaFNNOUc?oc=5",
-      "publishedAt": "2026-11-21",
-      "sourceId": "google-news",
-      "sourceName": "健美家",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [
-        "簡易宿所"
-      ],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.kenbiya.com/ar/cl/jikenbo/99.html"
     },
     {
       "id": "6kz9av",
@@ -1929,7 +1876,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.coolkagawa.jp/news/entry-6115.html",
       "image": "https://www.coolkagawa.jp/media/001/202611/IP261116TAN000030000_00.jpg"
@@ -1956,7 +1903,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://www.shikoku-np.co.jp/dg/article.aspx?id"
     },
@@ -1983,7 +1930,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-26",
       "articleUrl": "https://neyagawa.goguynet.jp/2026/11/14/syukuhaku_ryokan_kaisei/",
       "image": "https://neyagawa.goguynet.jp/wp-content/uploads/sites/35/2023/12/hokenhukushi.jpg"
@@ -2032,7 +1979,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.yahoo.co.jp/articles/94c694ccde3f2ead72478e464147d159a188584c",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261102-08437763-ytv-000-6-thumb.jpg?exp=10800"
@@ -2059,7 +2006,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-03",
       "articleUrl": "https://okatakashi.net/archives/15584",
       "image": "https://okatakashi.net/tTp/wp-content/uploads/2026/11/%E6%97%85%E9%A4%A8%E6%A5%AD%E8%A6%8F%E5%88%B6%E5%BC%B7%E5%8C%96.jpg"
@@ -2084,7 +2031,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.traicy.com/posts/20261108387271/",
       "image": "https://www.traicy.com/wp-content/uploads/2026/11/taito.jpg"
@@ -2109,59 +2056,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-26",
       "articleUrl": "https://www.tokyo-np.co.jp/article/526609",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/6/2/8/b/628b1191474362c77b1e2832358a5a70_1.jpg"
-    },
-    {
-      "id": "1h2mq66",
-      "title": "東京・台東区、民泊業者に初の業務改善命令 定期報告を提出せず",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTEpUSlhzdFIyY2p6aUtRSjBnMnlFNHpfeGVnX1VBRWgtc3FxQ0dyNXpqcjdWZ3h4QTNmUmgySTM2UmVZSzM0M0ZKUnNwdWVrLVZtcVFBTmQ1UjlmRHQxTzlILWxfRk12?oc=5",
-      "publishedAt": "2026-11-07",
-      "sourceId": "google-news",
-      "sourceName": "毎日新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://mainichi.jp/articles/20261107/k00/00m/310/107000c",
-      "image": "https://cdn.mainichi.jp/vol1/2026/06/09/20260609k0000m040171000p/0c10.jpg?1"
-    },
-    {
-      "id": "1s6cgv3",
-      "title": "東京・台東区が「民泊初の業務改善命令」半年間報告なしの4事業者、改善ない場合は公表",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2tncHhFSzh5eGZZVGc0US1FeHczVWtqWEwwTXU0d0xwdlUtZkloVmJXZGNoa3B5bng1cG5Kd1BJVHFfXzZsZm93dlowaGNQVEczeFJzcGoyMjFQd1BYaWhCdVRsU241SkpiRnl1M1AtNEQ4d1ppQ2REZnpUc3dZYm1iQzZMSE01UnpFWg?oc=5",
-      "publishedAt": "2026-11-05",
-      "sourceId": "google-news",
-      "sourceName": "産経ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.sankei.com/article/20261105-ODKTAQKKJROKXDTD6TRJB3RTA4/?outputType"
     },
     {
       "id": "vda31g",
@@ -2183,7 +2081,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUF024YU0S6A101C2000000/"
     },
@@ -2207,7 +2105,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC295E00Z21C26A0000000/"
     },
@@ -2231,35 +2129,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.asahi.com/articles/ASVC22J1KVC2PLZB00BM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261102003011_comm.jpg"
-    },
-    {
-      "id": "1ba9bs8",
-      "title": "民泊「年間ゼロ」で問題は解決するのか？ 「ウォーターベッド現象」が示すオーバーツーリズム規制の限界から考えてみた【コラム】",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04S20tWVRCZmFCMjdxYmVKMnlmUXh4dXl5YmpuLUJrT2t6Zk5UVVhhb25oMUQzVDB1Ukc1N3FRMC02YUZicjlDVFE4cHN1QVRRVFRXMg?oc=5",
-      "publishedAt": "2026-11-02",
-      "sourceId": "google-news",
-      "sourceName": "トラベルボイス",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.travelvoice.jp/20261102-160608",
-      "image": "https://www.travelvoice.jp/wp-content/uploads/2026/10/62e6412a-f9c1-4af1-84c9-2da5d871f0dd.jpg"
     },
     {
       "id": "1r68rlw",
@@ -2283,7 +2156,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://asadakaikei.or.jp/archives/9175"
     },
@@ -2307,7 +2180,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1817976",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/3/2/1200wm/img_327699e7727dba718bf5304487cf788b5220577.jpg"
@@ -2334,7 +2207,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://yasashii.asahi.com/articles/article_0016537.html",
       "image": "https://yasashii.asahi.com/assets/entry-16537-og_image.webp"
@@ -2361,7 +2234,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-10-30",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "bx5yvg",
@@ -2385,7 +2258,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-25",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-25",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUF3047S0Q6A031C2000000/"
     },
@@ -2411,7 +2284,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1817933",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/9/1200wm/img_097df0d40c07ff3c6b4dd44b8473b290742974.jpg"
@@ -2438,7 +2311,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.yomiuri.co.jp/national/20261030-GYT1T00083/",
       "image": "https://www.yomiuri.co.jp/media/2026/10/20261030-GYT1I00093-1.jpg?type=ogp"
@@ -2465,7 +2338,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.hokkaido-np.co.jp/article/1399060/",
       "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
@@ -2492,35 +2365,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.saitama-np.co.jp/articles/220848",
       "image": "https://www.saitama-np.co.jp/images/ogp-new.png"
-    },
-    {
-      "id": "8i7m9z",
-      "title": "大阪市役所＝大阪市北区",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzNhYXF1bDhKazNvOEVpaTlSUkNZOVk2VU1FYmluZkR6cEZuNkdwdUtENjRvY0doNEJTbVNDVTFGSXlQdW5rX25GRnd5MnJCVHhFS2dqTkJUT2RqLTQ2X2tLUTBRWnBMMVIwM0FxM2JNYXFiT1Z6eGEzb2k1c3I5RHZYS1l3LWNPWFhwMmJXWU82MDhON3RjdHd4MzF2Z1R6eVE?oc=5",
-      "publishedAt": "2026-10-29",
-      "sourceId": "google-news",
-      "sourceName": "産経ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "大阪府",
-        "東京都"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-08",
-      "articleUrl": "https://www.sankei.com/article/20261029-34BSLWCFF5K7NB7F5EPZEF7BCE/photo/JFBOMVQSDZIRLGBSWFPC75AG7M/"
     },
     {
       "id": "1ykzccc",
@@ -2544,7 +2392,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.asahi.co.jp/webnews/pages/abc_63315.html",
       "image": "https://www.asahi.co.jp/webnews/pages/img/data_file/20261029/63315/0/01a1871f-b9d6-726c-b147-95a057688ca4.jpg"
@@ -2569,7 +2417,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/461f5781b24acac5850a8fd615885d4c4daef787",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261029-03659820-clc_korea-000-1-view.jpg?exp=10800"
@@ -2596,7 +2444,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.sankei.com/article/20261029-34BSLWCFF5K7NB7F5EPZEF7BCE/"
     },
@@ -2622,7 +2470,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.asahi.com/articles/ASVBY3DVCVBYOXIE01YM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261029004104_comm.jpg"
@@ -2647,7 +2495,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://news.kobekeizai.jp/blog-entry-23717.html",
       "image": "https://blog-imgs-187.fc2.com/k/o/b/kobekeizai/20261023govSaito.jpg"
@@ -2674,7 +2522,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-02",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://web.pref.hyogo.lg.jp/kf14/ryokan/r8jourei.html",
       "image": "https://web.pref.hyogo.lg.jp/shared/site_2026rn/images/sns/logo.jpg"
@@ -2701,7 +2549,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-10-21",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "nt8rqt",
@@ -2725,7 +2573,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-05",
       "articleUrl": "https://www.asahi.com/articles/ASVBN21F3VBNOXIE02SM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261020002495_comm.jpg"
@@ -2750,7 +2598,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/5ba38953e80f94400c1c460f97a4375041f15ccb",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261020-00000144-kyodonews-000-3-view.jpg?exp=10800"
@@ -2778,7 +2626,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://web.pref.hyogo.lg.jp/awk06/sumotoryokann.html",
       "image": "https://web.pref.hyogo.lg.jp/shared/site_2026rn/images/sns/logo.jpg"
@@ -2803,7 +2651,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://mainichi.jp/articles/20261018/ddm/005/070/106000c",
       "image": "https://cdn.mainichi.jp/vol1/2026/10/18/20261018ddm005070120000p/0c10.jpg?1"
@@ -2828,7 +2676,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://news.yahoo.co.jp/articles/709e4f92183b9059bc4e94f80f989ff4776a83ea",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261017-01511115-shincho-000-1-view.jpg?exp=10800"
@@ -2853,7 +2701,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://iwasetakeshi.net/2026/10/nerima-minpaku-rules-living-environment/",
       "image": "https://iwasetakeshi.net/wp-content/uploads/2026/10/951eca5cdbfab828b53153307accbac5.png"
@@ -2880,7 +2728,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-10-16",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1op35sw",
@@ -2904,7 +2752,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-19",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "14nrhx0",
@@ -2926,7 +2774,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "2ic3rm",
@@ -2950,7 +2798,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.starnewskorea.com/ja/star/2026/10/09/2026100906515310174",
       "image": "https://image.starnewskorea.com/i/og169/21/2026/10/2026100906515310174_1.jpg"
@@ -2977,7 +2825,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://voix.jp/credit-cards/market-data-analysis-japan/"
     },
@@ -3001,7 +2849,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://s.mxtv.jp/tokyomxplus/mx/article/202610081030/detail/",
       "image": "https://s.mxtv.jp/tokyomxplus/mx/public/article/mainVisual/j85bajbzrgdjxx1w6nxeocv5jqt9zj.jpg"
@@ -3028,7 +2876,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://news.yahoo.co.jp/articles/f4076ca2effbd85f916ea4f6e7c88a6098f3831d",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261001-09845967-ytv-000-5-thumb.jpg?exp=10800"
@@ -3053,7 +2901,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-10-09",
       "articleUrl": "https://www.asahi.com/articles/ASVB72545VB7OXIE00TM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20261007002927_comm.jpg"
@@ -3078,7 +2926,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://news.yahoo.co.jp/articles/b912bb6b97adfa400de09f7f0a9f2386e17151f6",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261006-00000002-friday-000-1-view.jpg?exp=10800"
@@ -3106,7 +2954,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-29",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://tokyonewsmedia.com/archives/28772"
     },
@@ -3132,7 +2980,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.pref.aichi.jp/soshiki/chita-hc/chitaminpaku.html"
     },
@@ -3156,7 +3004,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.hokkaido-np.co.jp/article/1384154/",
       "image": "https://static.hokkaido-np.co.jp/image/article/size1/7/d/e/e/7dee0b7791ebf42e73f8107a04fd88a3_1.webp?20261212193730"
@@ -3183,7 +3031,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.nikkei.com/article/DGKKZO99038590Q6A930C2CM0000/"
     },
@@ -3209,7 +3057,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://mbp-japan.com/hyogo/fp-takeshita/column/5237496/"
     },
@@ -3233,7 +3081,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.hokkaido-np.co.jp/article/1380378/",
       "image": "https://static.hokkaido-np.co.jp/image/article/size1/7/d/e/e/7dee701c844c8d5c7627a8d214898d4d_1.webp?20261206104742"
@@ -3260,7 +3108,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-29",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://news.ntv.co.jp/n/ytv/category/society/yt37a581ab71e647a1a35f42ee2ed198c7",
       "image": "https://image.gallery.play.jp/ytv-news/articles/9b365d3dc11b4273a131a1d9f2201d2c/ebc0f80d-578c-43c1-8354-c138cc6a4ff5.jpg?w=1200"
@@ -3287,7 +3135,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://news.yahoo.co.jp/articles/f4076ca2effbd85f916ea4f6e7c88a6098f3831d/images/000",
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnYLr-I2vxYmxtMtPQdpnZlu2yZHc8tNAX50N_zR1IHErEadLJ8-dvoG5tCLpoM5tSIm-ToBwh3jIiyNW63SgH_529GUNnrCHnWhv2hodYPDS"
@@ -3312,7 +3160,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-30",
       "articleUrl": "https://news.yahoo.co.jp/articles/59a9262257844f132595fe754db2b99ece34ccb4",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261001-06636516-ytv-000-5-thumb.jpg?exp=10800"
@@ -3339,34 +3187,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-30",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUF116O40R10C26A9000000/"
-    },
-    {
-      "id": "fvmn82",
-      "title": "新宿区、民泊の半数超が営業不能に？ 大阪の廃業率は50％超え！～月額3万円の定額運営代行サービス「AI民泊代行」で経営継続を支援",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91S1JzSGF0OFFDVlJtSWFqTDl3YkE5LVJvbDFiVmZFV0dtdWhqUmFJQjJFWFNOdjJyOFc4SVUxaElqcDFUbDVZWUlMc01tUnZYVTRuR2dmQUFpODJhbnZObUhyU2F1OW5LT3c?oc=5",
-      "publishedAt": "2026-09-30",
-      "sourceId": "google-news",
-      "sourceName": "健美家",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都",
-        "大阪府"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.kenbiya.com/ar/ns/release/p_service/10559.html"
     },
     {
       "id": "1u0t7ta",
@@ -3390,7 +3213,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-30",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1erv6fq",
@@ -3414,7 +3237,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-30",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "18ze0d9",
@@ -3436,7 +3259,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://www.r-yuuki.jp/2026/09/35270/",
       "image": "https://www.r-yuuki.jp/wp/wp-content/uploads/2023/09/0830DSC_0687.jpg"
@@ -3461,35 +3284,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://www.ht-tax.or.jp/topics/syukuhakuzei-tetsuzuki/",
       "image": "https://www.ht-tax.or.jp/wp-content/uploads/2026/09/shukuhakuzei_fig01.jpg"
-    },
-    {
-      "id": "1w1paon",
-      "title": "民泊への｢苦情924件｣で新宿区がようやく動いた…｢見える経済効果｣に浮かれた民泊行政の\"見えない代償\"",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SRkNjZkZ5d2R5dHJzelQwSGtHZnd1dmJNOXJjX3MtZXVMVG4tdGhjaVMwSzVkVFYxd2tHdENlTmFxX1U3djJTalNlUkJJal80dl94VHk1d1U?oc=5",
-      "publishedAt": "2026-09-28",
-      "sourceId": "google-news",
-      "sourceName": "PRESIDENT Online（プレジデントオンライン）",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-11",
-      "articleUrl": "https://president.jp/articles/-/119591?page",
-      "image": "https://president.ismcdn.jp/mwimgs/2/c/1200wm/img_2c68ad499a18aa8a3d86aa262da055cf1444433.jpg"
     },
     {
       "id": "13q5uqj",
@@ -3511,7 +3309,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-30",
       "articleUrl": "https://www.tokyo-np.co.jp/article/517933",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/3/6/9/1/3691cb68e257cfd3fd5bbf7559235fb6_1.jpg"
@@ -3536,7 +3334,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://www.kenbiya.com/ar/ns/for_rent/minpaku/10546.html"
     },
@@ -3560,7 +3358,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://sumida.keizai.biz/headline/1985/",
       "image": "https://images.keizai.biz/sumida_keizai/headline/1790307553_photo.jpg"
@@ -3587,7 +3385,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.nli-research.co.jp/report/detail/id"
     },
@@ -3613,7 +3411,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://mbp-japan.com/hyogo/fp-takeshita/column/5236871/"
     },
@@ -3637,7 +3435,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-27",
       "articleUrl": "https://www.advertimes.com/20260924/article558248/",
       "image": "https://cdn.advertimes.com/wp-content/uploads/2026/09/home-sharing_sleeping-in-t-car-p_overnight-shinkansen_ogp.jpg"
@@ -3664,7 +3462,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://mbp-japan.com/hyogo/fp-takeshita/column/5236768/"
     },
@@ -3690,7 +3488,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://biz.chosun.com/jp/jp-society/2026/09/23/7PDJUYQTHBDPBLH7WG6MCDXU6M/"
     },
@@ -3714,7 +3512,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.jiji.com/jc/article?k"
     },
@@ -3740,7 +3538,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-28",
       "articleUrl": "https://news.yahoo.co.jp/articles/8892e1a94c3f2f3aedac478c0b7303720ddf8ea5",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800"
@@ -3765,34 +3563,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.nikkei.com/article/DGXZQODK190HL0Z10C26A9000000/"
-    },
-    {
-      "id": "1ce65tk",
-      "title": "板橋区、全域禁止へ条例改正案 民泊、家主不在型の平日営業 28日まで意見公募",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51dU5KaFRHUlNLTTZBUGNPSXd6RWwyQjNWM0JJYlpndXN0Wjl6Vk1scUpNSnQzdm5EbTMyM1U5Q2I5UDNJb1lKQTdVVnZYbzF3N09R?oc=5",
-      "publishedAt": "2026-09-16",
-      "sourceId": "google-news",
-      "sourceName": "東京新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.tokyo-np.co.jp/article/515733",
-      "image": "https://static.tokyo-np.co.jp/image/article/size1/6/d/a/5/6da54bb648cbba9eb4a25ee2d5b13c08_1.jpg"
     },
     {
       "id": "oeuz29",
@@ -3814,7 +3587,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.tokyo-np.co.jp/article/514985",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/a/d/e/e/adeee74f076720c723646740d4b7567e_1.jpg"
@@ -3839,34 +3612,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.sankei.com/article/20260912-C2CHJUNQNZOJLICWZIKFOLJPLI/"
-    },
-    {
-      "id": "1qokkiu",
-      "title": "東京都世田谷区、民泊の条例改正素案について見解 「地域との共生を進める」",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVGVzTWFfZXdsM2hrVE9fdEJfd1pIWnlwX1pHVzMxREk4SWVzaGt6UXdpelM2b1BZQUJNeGFQaVhzVFFVZUhEYTR2amdGblFPdUFmUHNlZw?oc=5",
-      "publishedAt": "2026-09-11",
-      "sourceId": "google-news",
-      "sourceName": "TRAICY",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.traicy.com/posts/20260911381567/",
-      "image": "https://www.traicy.com/wp-content/uploads/2026/09/setagaya.jpg"
     },
     {
       "id": "1juub3f",
@@ -3890,7 +3638,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-28",
       "articleUrl": "https://www.sankei.com/article/20260910-DSSUVFRBCJCMPO4ND2J62DH6QU/"
     },
@@ -3914,7 +3662,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.ktv.jp/news/feature/260908-minpaku/"
     },
@@ -3938,7 +3686,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.asahi.com/articles/ASV982J7TV98OXIE014M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260908002980_comm.jpg"
@@ -3963,7 +3711,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-29",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://news.yahoo.co.jp/articles/99d0e89eae1ed2953bdfe6cad37da0fdb64ed8b6",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260903-01895285-ytv-000-3-thumb.jpg?exp=10800"
@@ -3988,35 +3736,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.traicy.com/posts/20260909381446/",
       "image": "https://www.traicy.com/wp-content/uploads/2025/09/shinjuku.jpg"
-    },
-    {
-      "id": "uwbq2w",
-      "title": "【解説】“全国最多”新宿区が民泊規制強化へ 約半数が営業できなくなる可能性…強化のワケは？【#みんなのギモン】",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFlUR2gwV2V2UWxrckRad3YtWDJ6VkhrSXpyUm93Y050M1o5VVNaM0JRV0txWTZqSEpRTk52aDNlbU9TdU5nMFIzV3FyWG5MSlA4YzBOTkVjREpTajZaWWZzQkh1NzFlVFhobjZ2ZE5QenZIc1B0MW5vRXRDdW9nLXdR?oc=5",
-      "publishedAt": "2026-09-08",
-      "sourceId": "google-news",
-      "sourceName": "日テレNEWS NNN",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "東京都"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://news.ntv.co.jp/category/society/f4fe5429ba304a7fa51602f42b71fb94?p",
-      "image": "https://news.ntv.co.jp/gimage/n24/articles/3e8ca4b205ad4cb2a3bc087161838e49/4870c196-f540-433d-b2ba-4af59cebdb5e.jpg?w=1200"
     },
     {
       "id": "jqaukh",
@@ -4041,10 +3764,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.fnn.jp/articles/-/1109984?display",
       "image": "https://fnn.ismcdn.jp/mwimgs/0/3/1200/img_032f280536e37e64d19546b7ed5e02af214197.jpg"
+    },
+    {
+      "id": "idiqka",
+      "title": "東京・台東区、住宅地などで新たな民泊禁止へ 27年1月より",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTEtTZUR6VmFfV0QwaDFzU2c4UlN2YTBNRHBQcTcxR095OXRTaXUxZUJvWnk5TWp5NWVla2ZjRGpHWmZvX08yemhnRXVoYzFPYlE0R0t6dkZqcDNYZlFhTmRWdklKQ0NFbUM5Uw?oc=5",
+      "publishedAt": "2026-09-08",
+      "sourceId": "google-news",
+      "sourceName": "日本経済新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.nikkei.com/article/DGXZQOCC083VO0Y6A900C2000000/"
     },
     {
       "id": "hum6i0",
@@ -4066,7 +3813,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-09",
       "articleUrl": "https://www.sankei.com/article/20260907-6KMH7C7KHBI4FDJDHRJNGLTQJY/"
     },
@@ -4090,7 +3837,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCD279YC0X20C26A8000000/"
     },
@@ -4117,7 +3864,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.ktv.jp/news/feature/260904-minpaku/gallery/453074/"
     },
@@ -4141,35 +3888,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.traicy.com/posts/20260907381210/",
       "image": "https://www.traicy.com/wp-content/uploads/2022/07/dcd2248418a767a0863aeeab5d579bd5.jpg"
-    },
-    {
-      "id": "ono3ik",
-      "title": "民泊推進条例について、9/15（火）から10/6（火）まで「区民意見募集」が始まります",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsc0lmQ1B1YUM4Z2drLWFCX3ROOVMzZTlmTXg1dHZGcWFkVEFwcUxVeWdBOUQtQ3YzU3JqSTBrN3hDZVR0ejFBUFFR?oc=5",
-      "publishedAt": "2026-09-04",
-      "sourceId": "google-news",
-      "sourceName": "https://momono.info/",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://momono.info/archives/29521",
-      "image": "https://momono.info/wp-content/uploads/2026/09/260904_slide-scaled.jpg"
     },
     {
       "id": "9pdkn8",
@@ -4191,7 +3913,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.jichiken.jp/chokugen/0061/",
       "image": "https://www.jichiken.jp/wp-content/uploads/2022/08/tabiraki_kantaro_3x4-1-225x300.jpg"
@@ -4216,7 +3938,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.asahi.co.jp/webnews/pages/abc_62354.html",
       "image": "https://www.asahi.co.jp/webnews/pages/img/data_file/20260903/62354/0/01a066a4-e568-703c-8199-337acb83a2ee.jpg"
@@ -4243,7 +3965,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://www.city.sumida.lg.jp/kenko_fukushi/eisei/juutaku_syukuhaku/jr/minnpakusyuuhen.html",
       "image": "https://www.city.sumida.lg.jp/images/slogo.png"
@@ -4268,7 +3990,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.yahoo.co.jp/articles/c94a18ab54dcaa4980cd34892f3e56a82e21498c",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260903-00000127-kyodonews-000-3-view.jpg?exp=10800"
@@ -4293,7 +4015,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-28",
       "articleUrl": "https://www.asahi.com/articles/ASV922Q01V92OXIE004M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260902003123_comm.jpg"
@@ -4318,7 +4040,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.sanyonews.jp/article/1983203?rct",
       "image": "https://static.sanyonews.jp/image/article/size1/3/f/c/0/3fc0cd854d433ff6a81a327df6afb0ef_1.jpg"
@@ -4343,7 +4065,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.tokyo-np.co.jp/article/513046",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/b/d/9/c/bd9c23b5f2db0a7f309d6d97de3f301c_1.jpg"
@@ -4368,7 +4090,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-09",
       "articleUrl": "https://www.asahi.com/articles/ASV92328FV92OXIE006M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260902003377_comm.jpg"
@@ -4393,7 +4115,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1782157",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/c/2/1200wm/img_c2e8511b5f7b023fb6e6ead6657c2d36867563.jpg"
@@ -4420,7 +4142,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1ps8jhk",
@@ -4442,7 +4164,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1782076",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/9/1200wm/img_09efc80739d20a3c76efd268562f06621313830.jpg"
@@ -4467,35 +4189,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1780640",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/9/1200wm/img_09efc80739d20a3c76efd268562f06621313830.jpg"
-    },
-    {
-      "id": "dvbi5j",
-      "title": "Emposy、「民泊規制マップ」を無料公開",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CWUU1eHl4bHBIRjZnT0w1WjN3QmI2ekthLVctTkw0Q0hzMnoxVlFORGJUUjdpX0JEdC1RbktJZHc5MjV4dHZacjZSQno2UQ?oc=5",
-      "publishedAt": "2026-08-28",
-      "sourceId": "google-news",
-      "sourceName": "旅行新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-11",
-      "articleUrl": "https://www.ryoko-net.co.jp/?p",
-      "image": "https://www.ryoko-net.co.jp/wp/wp-content/uploads/2026/11/main-14.jpg"
     },
     {
       "id": "lxjsmh",
@@ -4519,7 +4216,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-01",
       "articleUrl": "https://www.projectdesign.jp/articles/news/bb8b95bc-2975-4efe-8791-a6293ac89f25",
       "image": "https://cdn.projectdesign.jp/uploads/2026/07/20/4UHT80HorOeivUnG8po43O4aBQ9UMnHriTjWcq8B.jpg"
@@ -4544,7 +4241,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1777164",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/9/b/1200wm/img_9bb5b851a646d4e19068bba7b65ebcf1373483.jpg"
@@ -4569,10 +4266,35 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-13",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-13",
       "articleUrl": "https://news.yahoo.co.jp/articles/1cb11166129192f504a89d9695e9243236ddf5b2",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260822-03649493-clc_korea-000-1-view.jpg?exp=10800"
+    },
+    {
+      "id": "15wvn0y",
+      "title": "都内で広がる民泊トラブル…深夜の騒音や敷地への侵入に悩む住民の悲鳴。自治体の対応は",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wcFVaY1B6MF9jT2liN2lCMkExTXhLajRiNl9DTy1PXzB5V0E3ZFpHQ1hMTXBhWi1qbWpYZjhEMk5PNGo2NklTbzcwTU5rTFA4Tk1QRDdjT01GdUxWNHpwUUlIbWhBUEJZenJDMzhJMNIBakFVX3lxTE5DZXBFSGJiMXBxYll6dG41YjZ0Znk0c0l0LURreG9qdHFsdk9ndV9ZaXFWRFVuUWNRWGFsa0xqTnhld3ZaZFc1c0VtOXQwNzJrcmN0aHBCcGZzZDRGQ0NralBSTkRLV09CUXc?oc=5",
+      "publishedAt": "2026-08-20",
+      "sourceId": "google-news",
+      "sourceName": "TOKYO MX",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://s.mxtv.jp/mxnews/article/chiiki/14intyw6rpt5xtwmk.html",
+      "image": "https://s.mxtv.jp/mxnews/rss/thumb560/thumb_4intyw6rpt5xtwmk.jpg"
     },
     {
       "id": "1h0xhyi",
@@ -4594,7 +4316,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://okatakashi.net/archives/15276",
       "image": "https://okatakashi.net/tTp/wp-content/uploads/2026/08/%E6%B0%91%E6%B3%8A-%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1.jpg"
@@ -4621,7 +4343,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://jichitai.works/articles/3724",
       "image": "https://static.jichitai.works/uploads/articles/sns/sns-da7d93699b917dfc83a1dbcc96dc18759c5566d5.jpg"
@@ -4646,7 +4368,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-06",
       "articleUrl": "https://okatakashi.net/archives/14775",
       "image": "https://okatakashi.net/tTp/wp-content/uploads/2026/02/ChatGPT-Image-2026%E5%B9%B42%E6%9C%8818%E6%97%A5-10_37_42-1.jpg"
@@ -4673,10 +4395,37 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-10-01",
       "articleUrl": "https://www.kyoto-minpo.net/archives/2026/08/15/post-33231.php",
       "image": "https://www.kyoto-minpo.net/web/wp-content/uploads/2026/08/20260814_002.jpg"
+    },
+    {
+      "id": "12zhof0",
+      "title": "変貌する人情の街「大阪・西成」中国出身者による開発で急増する特区民泊…生まれる賑わいと追われる住民【報道特集】",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQndkWHUxb2l2VUl1NWtwVDZsRDlIYjZ6TE1ISHk3N1ZJaXE4bEVlSDZKQ09wRExRZWdReXNpT1ZGVThSUTg1TDVPemhob1ZwZVZ5M2kwdw?oc=5",
+      "publishedAt": "2026-08-15",
+      "sourceId": "google-news",
+      "sourceName": "TBS NEWS DIG",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "大阪府"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "特区民泊"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://newsdig.tbs.co.jp/articles/-/2871737",
+      "image": "https://newsdig.ismcdn.jp/mwimgs/6/7/1200w/img_67a55885cf8f58da560d18c7c49afc34285382.jpg"
     },
     {
       "id": "3h7ofs",
@@ -4698,7 +4447,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-07",
       "articleUrl": "https://allatanys.jp/blogs/30887/",
       "image": "https://allatanys.jp/wp/wp-content/uploads/2026/08/S__91996169-300x225.jpg"
@@ -4723,7 +4472,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://www.kenbiya.com/ar/ns/for_rent/minpaku/10375.html"
     },
@@ -4749,7 +4498,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://www.mlit.go.jp/kankocho/topics06_00065.html",
       "image": "https://www.mlit.go.jp/kankocho/content/810004410.png"
@@ -4776,15 +4525,15 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-07",
       "articleUrl": "https://news.yahoo.co.jp/articles/6291df725802ae1056a689fca0ab7efb9ad968e0",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260803-01372518-ytv-000-1-view.jpg?exp=10800"
     },
     {
-      "id": "1sbkxd0",
+      "id": "1va34rd",
       "title": "【怒り】自宅の隣が突然民泊に…騒音や誤配達で住民から悲鳴 特区民泊を導入した東京・大田区で苦情が5倍に",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3dEWkgxZWdST3E0aV85VXZLdWFPVmZtaVVCUkNhZmVINmo5QXQ1TUdlR0t1NUJOanliRkZsUXc2bmgxd2NxcUR5TjJCWHczdDJCWk9jMTJaMzduOE15c09XR3daMEZ3S1JNT3NqRDA5OUVuODMteU5hQnVFYjNrdl9JWlBMZHZKc2RVZQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORzUzQ3lOMnJ5YVhnVmh1OFVXbnFLdloxOG8tVU44b0FXRFg4bWdEampmR0VGQnRWbU9qdDBoaHdJazMwSWRsclB1V3FfdnpCbGdQXzRqb2paQmdWSWVKNDNERDBiQmpSRFFKOUg3dUVYN0syakFjeDhZMzVybk9EalcwbU12T2c?oc=5",
       "publishedAt": "2026-08-02",
       "sourceId": "google-news",
       "sourceName": "日テレNEWS NNN",
@@ -4802,10 +4551,10 @@
       ],
       "score": 3,
       "matchedKeywords": [],
-      "fetchedAt": "2026-12-07",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-07",
-      "articleUrl": "https://news.ntv.co.jp/n/ytv/category/society/yt4f1f77a94d804e84917a215668b32974?p",
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.ntv.co.jp/n/ytv/category/society/yt4f1f77a94d804e84917a215668b32974",
       "image": "https://image.gallery.play.jp/ytv-news/articles/b90b1219f3d347229195c4f07e8875a0/ea19b68c-9c60-44f7-b7f5-ebf2a0d16b00.jpg?w=1200"
     },
     {
@@ -4830,7 +4579,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "a8u25r",
@@ -4854,31 +4603,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "pcqq2y",
-      "title": "民泊「ゼロ日規制」可能に、地域への悪影響に対策 観光庁らが自治体に通知",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uNlpYRlF6QUlCX3ZoYWJUam5rdEprR294M0xKV2xYVEpUV3F1Rkxubl9WclVJWG9lakNSZnczVDJ5ZXBRU0NYaHY4TklVUTYtN1NseA?oc=5",
-      "publishedAt": "2026-07-27",
-      "sourceId": "google-news",
-      "sourceName": "観光経済新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-11",
-      "articleUrl": "https://www.kankokeizai.com/2607270630kks/"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "b0fp0c",
@@ -4902,7 +4627,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC157LB0V10C26A7000000/"
     },
@@ -4926,7 +4651,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.tokyo-np.co.jp/article/503324",
       "image": "https://static.tokyo-np.co.jp/image/article/size1/7/d/f/d/7dfd5aba8c65980d335c5fdc974ed7ed_1.jpg"
@@ -4951,34 +4676,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.jimin.jp/news/information/213855.html",
       "image": "https://www.jimin.jp/news/information/img/213855_01.png"
-    },
-    {
-      "id": "zyetln",
-      "title": "民泊の実質禁止、条例で可能に",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iRnRJYURFbU1GZ0lmTTNKVHZZQk9wQkpnWkVZWEZwVHEzQVFINEY2N1BDR1liUEFjQzVHUUQtdEpXVmFtYmF1RjhZX0lYQ2do?oc=5",
-      "publishedAt": "2026-07-16",
-      "sourceId": "google-news",
-      "sourceName": "Housing Tribune Online",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://htonline.sohjusha.co.jp/113955/"
     },
     {
       "id": "1wr2z5w",
@@ -5000,7 +4701,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://www.47news.jp/14632999.html",
       "image": "https://img.cf.47news.jp/public/photo/c1f989f66cd77cf3099bde3e78493e7c/photo.jpg"
@@ -5025,7 +4726,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://news.yahoo.co.jp/articles/e0029ce4651112e67a563cae7da0963808bbf28c",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260716-00000103-kyodonews-000-6-view.jpg?exp=10800"
@@ -5050,7 +4751,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://digital.kentsu.co.jp/articles/artcl_rglr/01KXCZT0W7VDX09R19JJT83X5J"
     },
@@ -5079,7 +4780,32 @@
         "住宅宿泊事業"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
+    },
+    {
+      "id": "kc1a1p",
+      "title": "観光庁ら、民泊の禁止やICT管理の義務付けを可能に 地方公共団体に通知",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WY1VhS0hMZG9PelFsWTVvc3AycnM4dFpwakNJRjVKTEsxczJjcTZxZDhVQXRMRFFMNExvaWhidW5hOTIwOXdqU0FNTHUwUEpleW1pVDBQaw?oc=5",
+      "publishedAt": "2026-07-15",
+      "sourceId": "google-news",
+      "sourceName": "TRAICY",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "law",
+        "name": "法改正"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.traicy.com/posts/20260715376346/",
+      "image": "https://www.traicy.com/wp-content/uploads/2020/10/mlit.jpg"
     },
     {
       "id": "6z0wzn",
@@ -5101,7 +4827,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://www.travelvoice.jp/20260715-160180",
       "image": "https://www.travelvoice.jp/wp-content/uploads/2024/09/44fafef1-9cf2-4d85-8970-259435edee3e.jpg"
@@ -5128,7 +4854,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1kpvesh",
@@ -5152,7 +4878,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-09",
       "articleUrl": "https://www.mlit.go.jp/kankocho/news06_00067.html",
       "image": "https://www.mlit.go.jp/kankocho/content/810004410.png"
@@ -5179,7 +4905,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-08",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC142080U6A710C2000000/"
     },
@@ -5203,7 +4929,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.yahoo.co.jp/articles/154257d2abfea16a101d6854a80aaa45b6bfa710",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260710-00010000-osknichi-000-1-view.jpg?exp=10800"
@@ -5228,7 +4954,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://weekly-osakanichi2.net/archives/53881",
       "image": "https://weekly-osakanichi2.net/wp-content/uploads/2026/07/1002.jpg"
@@ -5253,7 +4979,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1d0uy1y",
@@ -5275,7 +5001,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://japan-forward.com/ja/japan-rethinks-short-term-rental-rules-to-protect-communities/",
       "image": "https://cdn.japan-forward.com/wp-content/uploads/2026/07/WG4ZMMSFAJMLDGGJBD4KP7L23U.webp"
@@ -5302,7 +5028,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "12d95ls",
@@ -5324,7 +5050,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-01",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-02",
       "articleUrl": "https://uchicomi.com/uchicomi-times/category/money/estate/15386/",
       "image": "https://uchicomi.com/assets/img_blog_article/202607/5ef2be8dbf133f709dd20712b973d62d.jpg"
@@ -5351,7 +5077,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://travel.watch.impress.co.jp/docs/news/2122257.html"
     },
@@ -5375,32 +5101,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "183ype4",
-      "title": "宿泊税の導入について",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNend6S3FfWWRwR0xLWUpPYnpwZ0ZsZ3kwUVNqNDYyTXBfQl9jTnc4M0NlN1YzUGtaTjFtVkZHM1dQX1dLd1RQc0s0bUNVNmM2QWpjcjlHbXJfZ1o5QVJlak9n?oc=5",
-      "publishedAt": "2026-07-01",
-      "sourceId": "google-news",
-      "sourceName": "熊本市公式サイト",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.city.kumamoto.jp/kiji00357587/index.html",
-      "image": "https://www.city.kumamoto.jp/dynamic/common/images/ogp/og_image.png"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "wdc6gq",
@@ -5424,7 +5125,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.nishinippon.co.jp/image/1055293/",
       "image": "https://www.nishinippon.co.jp/uploads/image/1913559/sns_PN2026062901000409.-.-.CI0003.jpg"
@@ -5451,7 +5152,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-06",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://news.at-s.com/article/2004494"
     },
@@ -5477,7 +5178,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.nishinippon.co.jp/item/1509881/",
       "image": "https://www.nishinippon.co.jp/uploads/image/1913556/sns_PN2026062901000406.-.-.CI0003.jpg"
@@ -5504,7 +5205,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.nishinippon.co.jp/image/1055292/",
       "image": "https://www.nishinippon.co.jp/uploads/image/1913558/sns_PN2026062901000408.-.-.CI0003.jpg"
@@ -5529,7 +5230,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.shinmai.co.jp/news/article/gf01d91mekcp59hf39a8cm40",
       "image": "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s6b15jfhtmudo0hi50_M.jpg"
@@ -5556,10 +5257,36 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-11",
       "articleUrl": "https://www.asahi.com/articles/ASV6N3R1XV6NUDCB001M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260620003542_comm.jpg"
+    },
+    {
+      "id": "1afdbeh",
+      "title": "要望書「住宅宿泊事業制度の適正化」 東京都特別区の代表6区長が金子国交相に提出",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jVFlnT2xxaUY3LTJLXzZ5bXQwa3FJNVhYeDEza3ZFWDJSby1HcTB4Y3BKME5FQzBCcEJ4YTZJMnBBQWdKSnR1YkJ0SVp1Zw?oc=5",
+      "publishedAt": "2026-06-19",
+      "sourceId": "google-news",
+      "sourceName": "旅行新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "住宅宿泊事業"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.ryoko-net.co.jp/?p"
     },
     {
       "id": "ykdwnl",
@@ -5583,7 +5310,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-24",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-29",
       "articleUrl": "https://mbp-japan.com/fukuoka/saiken/column/5226737/",
       "image": "https://mbp-japan.com/elements/fukuoka/profiles/saiken/profile/thumbnail_l_1691977250.jpg"
@@ -5610,10 +5337,87 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://gentosha-go.com/ud/seminar/id/6a2617ed905bd477e5000000",
       "image": "https://ggo.ismcdn.jp/mwimgs/d/f/1200w/img_df96157efe6927b7581ac32b74b87f34193016.jpg"
+    },
+    {
+      "id": "lrt363",
+      "title": "特別区長会の有志の区長が連名で、国に 「住宅宿泊事業の適正化に関する要望書」を提出",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5Yk9vOGZrclU0ejdEaTF3T1JYWWtIbHRieWZpS3dlRkk2THJJbUxqMlB3OW0xdkpoSDhXc3MzRENtLUU2Mzk4?oc=5",
+      "publishedAt": "2026-06-18",
+      "sourceId": "google-news",
+      "sourceName": "Newscast",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "住宅宿泊事業"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://newscast.jp/news/1964128",
+      "image": "https://www.atpress.ne.jp/attachments/fK3k5cF2ZvmCd3EHEZs7.jpg"
+    },
+    {
+      "id": "3clcnv",
+      "title": "東京都豊島区、民泊事業者15事業者23施設に区初の業務停止命令 7月1日から1年間",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11RzA2NkRoT1ZTdV9PYU5OOThIRnlzcHpsd0I2VV9ncHdrZjVUUENZOUdVMG5GTlA0dkl6bXcyTVBvSEVoeW50UVJKQm95bDhac0EyZmV0RQ?oc=5",
+      "publishedAt": "2026-06-18",
+      "sourceId": "google-news",
+      "sourceName": "TRAICY",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.traicy.com/posts/20260618373989/",
+      "image": "https://www.traicy.com/wp-content/uploads/2026/06/toshima-word.jpg"
+    },
+    {
+      "id": "1oz9fk1",
+      "title": "民泊の立地制限可能に 6月中に自治体へ通知検討（村田観光庁長官）",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JSVlmZHVCTFNPY0ZwcmVLWkpZWTJlcFJkUnpEdVdCU2tBRzk3eHdldlNiZXpEejEtaU1xQ3dna0tKTFliYl9qVHJWSkQ1Zw?oc=5",
+      "publishedAt": "2026-06-18",
+      "sourceId": "google-news",
+      "sourceName": "旅行新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.ryoko-net.co.jp/?p",
+      "image": "https://www.ryoko-net.co.jp/wp/wp-content/uploads/2026/11/main-16.jpg"
     },
     {
       "id": "8l8rx6",
@@ -5635,7 +5439,57 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
+    },
+    {
+      "id": "qakb57",
+      "title": "民泊、条例で事実上禁止可能に 居住環境悪化で観光庁が方針転換（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95SDgwQXRucG1SR3dzVmtDT0tiQWlxWWtlTmNRbXBvckN1Nkk3aV9CU0M5RThWQXUtbmk2dDg5VDRNYXdQTTFiOFpsM05nalFtYVZwV0VfbjNJa1JzaUhfMHNMeFZQdTlYX1JkUGRFaTJmMHhLOHNVVVNrdS02Y0k?oc=5",
+      "publishedAt": "2026-06-16",
+      "sourceId": "google-news",
+      "sourceName": "Yahoo!ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://news.yahoo.co.jp/articles/e5289e56b485029beb30225f88a0babb01f6890b",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260616-00000217-kyodonews-000-3-view.jpg?exp=10800"
+    },
+    {
+      "id": "1vbmv2w",
+      "title": "民泊の実質「営業禁止」条例を容認へ 観光庁、トラブル増で方針転換",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iSDV6YTdkdWNVNm5zLWJDWnhGUmJUS1hHT18ycE1DOW4xOF9MOGZsNG16S2VieHhEaVFyc29aRkNiOWEyVWFNUFRCVW5DbnkyNG0tNzMxcFJSZW5PY1BEaDBEVktKcEU?oc=5",
+      "publishedAt": "2026-06-16",
+      "sourceId": "google-news",
+      "sourceName": "朝日新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.asahi.com/articles/ASV6J2200V6JULFA023M.html",
+      "image": "https://imgopt.asahi.com/ogp/AS20260616002986_comm.jpg"
     },
     {
       "id": "14bhp8p",
@@ -5657,9 +5511,36 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-10",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUA054G70V00C26A6000000/"
+    },
+    {
+      "id": "1fpiqy7",
+      "title": "特別区長会の有志の区長が連名で、自由民主党に 「住宅宿泊事業の適正化に関する要望書」を提出【令和8年5月27日】",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzhYcW1JcWJrXzBSRk1mMTJCWFNoTTR5bzk4N3pDaEh0TWZHMUYzR3F0WFBBQ0N5VUdDNDBMa0lvb2RDTzROTjBBTGJuRU9xR19NaVFpVEt5eFhKdU04QnltYmFNeDNMV1JJUG9zMG94bUlkM1RhZEJtZ2NzTWlNR3N0bUI0LXBK?oc=5",
+      "publishedAt": "2026-06-05",
+      "sourceId": "google-news",
+      "sourceName": "墨田区",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "住宅宿泊事業"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.city.sumida.lg.jp/kuseijoho/kouhoukatudou/houdou/wadai/r8/080527.html",
+      "image": "https://www.city.sumida.lg.jp/images/slogo.png"
     },
     {
       "id": "1602d1v",
@@ -5683,7 +5564,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-23",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "176zlec",
@@ -5707,9 +5588,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.rakumachi.jp/news/practical/400189"
+    },
+    {
+      "id": "k52l77",
+      "title": "国交省、住宅宿泊管理業者への立入り検査の結果公表、44業者中35業者に指導",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tRFc1YmYwTGxPLXJFa1ZqTGViOVJhT1I3Z2ZSZXRJUGNFVXA3LVZOcFA4bXNwdkhoQUxta1hScGdRdGRMTjFtVGFHT3RSRnNpT2FQaQ?oc=5",
+      "publishedAt": "2026-06-02",
+      "sourceId": "google-news",
+      "sourceName": "トラベルボイス",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.travelvoice.jp/20260602-159900",
+      "image": "https://www.travelvoice.jp/wp-content/uploads/2021/05/a1040e10-2d11-4bec-b9d6-99c802564dee.jpg"
     },
     {
       "id": "dprpup",
@@ -5731,9 +5637,34 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-27",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.nikkei.com/article/DGKKZO96629050R00C26A6CM0000/"
+    },
+    {
+      "id": "191lie7",
+      "title": "新宿区、民泊事業者に都内2例目の「廃止命令」 国に規制強化も要望 [東京都]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15Q3VTVGlTenFEZWRiVjI5bXdwRGxjMjZ5SVJvTUpJUEtnckM4ZWdCb3paS2xjeVZIenU1empRb0cyY2xyTlk1LTZlTEpaNzI1ZTg0VHRHU1FjZ2hRRjFtaDFzbjdabmc?oc=5",
+      "publishedAt": "2026-06-02",
+      "sourceId": "google-news",
+      "sourceName": "朝日新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "local",
+        "name": "自治体ルール"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.asahi.com/articles/ASV6120KSV61OXIE02XM.html",
+      "image": "https://imgopt.asahi.com/ogp/AS20260601002438_comm.jpg"
     },
     {
       "id": "14dpn20",
@@ -5741,7 +5672,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uSlhkS2JVdHk4MldXLS1tZXBlOTBoVjJIYXY4TDlYUm85WUN3dDZzQU5BbHFyemd5SzM5QzRfMlZzS0hWNkxQWkdXd2VtRGI3MHpiS2VScTJsNmNzNkFYLW13?oc=5",
       "publishedAt": "2026-06-01",
       "sourceId": "google-news",
-      "sourceName": "朝日放送",
+      "sourceName": "ABCテレビ",
       "via": "報道各社（Google ニュース経由）",
       "isPrimary": false,
       "areas": [
@@ -5757,7 +5688,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11"
     },
     {
@@ -5782,7 +5713,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://newsdig.tbs.co.jp/articles/-/2687674",
       "image": "https://newsdig.ismcdn.jp/mwimgs/f/9/1200w/img_f9b16b0cca8fdd2f054bc32f7bb2c4fa552270.jpg"
@@ -5809,7 +5740,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.yomiuri.co.jp/local/kansai/news/20260529-GYO1T00148/",
       "image": "https://www.yomiuri.co.jp/media/2026/05/20260529-GYO1I00150-1.jpg?type=ogp"
@@ -5836,7 +5767,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.tv-asahi.co.jp/news_society/articles/photos/900191777.html",
       "image": "https://news.tv-asahi.co.jp/articles_img/900191777_1920.jpg"
@@ -5863,7 +5794,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://news.tv-asahi.co.jp/news_society/articles/900191777.html",
       "image": "https://news.tv-asahi.co.jp/articles_img/900191777_1200.jpg"
@@ -5890,7 +5821,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOUF229L30S6A520C2000000/"
     },
@@ -5916,7 +5847,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "mak9yf",
@@ -5940,7 +5871,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-16",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-16",
       "articleUrl": "https://www.asahi.com/articles/ASV5Y32WMV5YOXIE04XM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260529002735_comm.jpg"
@@ -5967,7 +5898,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-11",
       "articleUrl": "https://www.asahi.co.jp/webnews/pages/abc_60736.html",
       "image": "https://www.asahi.co.jp/webnews/pages/img/data_file/20260529/60736/0/019e71ba-dae1-7733-be7d-7d3d2e43e233.jpg"
@@ -5994,33 +5925,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "1x3m8gv",
-      "title": "大阪市が特区民泊の新規受け付け停止 5月最多の千件超申請 既存の4900施設調査へ（写真・画像 1/1）",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFh2UGU1SzhnQnVJdXhhNkhPZzdIX2NDLU5SZWtERUlhRVJXZG5WbDN1MWxZcUM1LXNwQ0tYel95Ti1raFN1Q0V6Qk1sdDdtWVBRZjM0cXoxcVBmUXNuQTF0cUxreXZrUTlfNTdnWkQxVmtEZnNhUkFJUmNBaWZtWG4zUWw4V2VCd3ZwbzVPbTViRzE4UnMwc2R3V0xSX3drLXc?oc=5",
-      "publishedAt": "2026-05-29",
-      "sourceId": "google-news",
-      "sourceName": "産経ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "大阪府"
-      ],
-      "category": {
-        "id": "market",
-        "name": "市場データ"
-      },
-      "businessTypes": [
-        "特区民泊"
-      ],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
-      "imageTriedAt": "2026-12-12",
-      "articleUrl": "https://www.sankei.com/article/20260529-7KOSCGB7KFJRBGYRQWDROZPNII/photo/YHPZA2VANRLAPHZZIZ6TRM25C4/"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1bhraoq",
@@ -6044,7 +5949,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://news.yahoo.co.jp/articles/2b06aacfd33441d477596cd11121465e71febc05",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260529-00000197-kyodonews-000-3-view.jpg?exp=10800"
@@ -6071,7 +5976,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.sankei.com/article/20260529-7KOSCGB7KFJRBGYRQWDROZPNII/"
     },
@@ -6097,7 +6002,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-18",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-18",
       "articleUrl": "https://mainichi.jp/articles/20260528/k00/00m/040/285000c",
       "image": "https://cdn.mainichi.jp/vol1/2026/05/28/20260528k0000m040283000p/0c10.jpg?1"
@@ -6124,7 +6029,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.fnn.jp/articles/-/1051265?display",
       "image": "https://fnn.ismcdn.jp/mwimgs/2/b/1200/img_2bb55a4c9a87c9beeee8d25b5810a66e219993.jpg"
@@ -6149,7 +6054,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-12-12",
       "articleUrl": "https://www.nikkei.com/article/DGXZQOCC2158F0R20C26A4000000/"
     },
@@ -6173,7 +6078,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.sankei.com/article/20260527-O5VSKPVR5RKQXPH7O5UZOIGFDE/"
     },
     {
       "id": "199nyzz",
@@ -6197,7 +6104,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-13",
       "articleUrl": "https://www.yomiuri.co.jp/national/20260527-GYT1T00073/",
       "image": "https://www.yomiuri.co.jp/media/2026/05/20260527-GYT1I00076-1.jpg?type=ogp"
@@ -6224,7 +6131,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.sankei.com/article/20260526-3JIMNA5X55NH7FEARLWG3O7XVY/"
     },
     {
       "id": "1hgzadv",
@@ -6248,7 +6157,9 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.sankei.com/article/20260526-3NYGNGYDKRIONNS3GCIRS76N7E/"
     },
     {
       "id": "18am94n",
@@ -6272,7 +6183,33 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.nikkei.com/article/DGXZQOFH2200U0S6A520C2000000/"
+    },
+    {
+      "id": "rqq599",
+      "title": "京都市が民泊事業者に業務停止命令 宿泊実績を報告せず 改善なければ廃止命令も検討",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtMk53R1FlWWIwU214eUpONG9WRmZYYV9URGR4bVBjMzd0ZGo3ZVh4dXNVMm9IeFE4VEFjU0d5U01QRkV2Wl9HampkUXhRdGlxZ29BNlJnWTdtNmllQVNNUUt5N0NsU3kyWU5NUzNIQnBHSGNBWXc?oc=5",
+      "publishedAt": "2026-05-22",
+      "sourceId": "google-news",
+      "sourceName": "産経ニュース",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "京都府"
+      ],
+      "category": {
+        "id": "market",
+        "name": "市場データ"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.sankei.com/article/20260522-GHTFMXZVQVOBBBUSX5O5SVV324/"
     },
     {
       "id": "auy9qx",
@@ -6296,7 +6233,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.nikkei.com/video/6396335814112/",
+      "image": "https://partsa.nikkei.com/parts/ds/images/video/movie_opg_line450.png"
     },
     {
       "id": "rsebfa",
@@ -6318,7 +6258,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ek8x5k",
@@ -6342,7 +6282,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://373news.com/news/local/detail/233890",
+      "image": "https://373news.com/_photo/2026/05/20260521D101000-imgIMAG2026051906080_imo_02_GD.jpg"
     },
     {
       "id": "1i7b8c",
@@ -6366,7 +6309,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.web.nhk/tv/an/osaka-hot-kansai/pl/series-tep-3GK4J7ZN6X/ep/6PWX6W52LN",
+      "image": "https://imgu.web.nhk/static/assets/images/tvepisode/te/6PWX6W52LN/6PWX6W52LN-eyecatch_f4dafdf30ea1dba17bfc6df25cc5186f.png"
     },
     {
       "id": "19vvgdp",
@@ -6388,7 +6334,8 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13"
     },
     {
       "id": "9rk7nv",
@@ -6412,7 +6359,8 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13"
     },
     {
       "id": "5okqum",
@@ -6436,7 +6384,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-24",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "tgfm1e",
@@ -6458,7 +6406,8 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13"
     },
     {
       "id": "yd4bed",
@@ -6480,7 +6429,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.asahi.com/articles/ASV523QJDV52ULOB01NM.html",
+      "image": "https://imgopt.asahi.com/ogp/AS20260502003667_comm.jpg"
     },
     {
       "id": "2s026f",
@@ -6504,7 +6456,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1u5v1l7",
@@ -6528,7 +6480,7 @@
         "訪日外国人"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1kmmvuu",
@@ -6550,7 +6502,108 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://web.pref.hyogo.lg.jp/kf14/minpaku_jissiyouryou/minpaku_sa-bisu.html",
+      "image": "https://web.pref.hyogo.lg.jp/shared/site_2026rn/images/sns/logo.jpg"
+    },
+    {
+      "id": "m8v88v",
+      "title": "豊島区、民泊23施設に1年の業務停止命令へ 定期報告義務違反で",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EWXh2ZU9WX1Q5eFM2VHAxRGdzNVByYlFWWkFWMUNXMGpCcERGME52YkM1ZVZyNm1zbmZWV2FZMHM2d1BUMEJEYzlUR0VYeDI3VWlLc0dxWXVJUUVjbXNfa0U1em1leXNzaEQ5WA?oc=5",
+      "publishedAt": "2026-04-24",
+      "sourceId": "google-news",
+      "sourceName": "日本経済新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.nikkei.com/article/DGXZQOCC244WP0U6A420C2000000/"
+    },
+    {
+      "id": "dez9iz",
+      "title": "京都市内でトラブル増える簡易宿所や民泊、どうする？ 京都市が国に「法令改正」要望",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rMWZ1MHFmRlN4cklKU2JJMGFRM3UzMnU4TnFxTEJiM3kxRW9Xd2FHcUUwX3dnRzZaQVFZTWQ4bmQtY0VTNWRtR0JpRnhZbGh4dkxQamQzLUo?oc=5",
+      "publishedAt": "2026-04-23",
+      "sourceId": "google-news",
+      "sourceName": "京都新聞デジタル",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "京都府"
+      ],
+      "category": {
+        "id": "law",
+        "name": "法改正"
+      },
+      "businessTypes": [
+        "簡易宿所"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1700938",
+      "image": "https://kyoto-np.ismcdn.jp/mwimgs/a/a/1200wm/img_aadaec89675efb217833a01104de4d801266160.jpg"
+    },
+    {
+      "id": "1wr2sdv",
+      "title": "第89回九都県市首脳会議（WEB開催）",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kaWVxdDBmQVZTemprWDdaOFdTUW83dlFZelZmS2c4MEdxU2hSMXNTVlp1LWFNZEg4ekpXbmtlLUpSMFo0T19Td0JNd0FOUzZXVlBncVdtSW9sbnlhS3RMd09NQXQ1TnVwcW9pLThDbk9vRFJtdWx1QnlIYW1rUQ?oc=5",
+      "publishedAt": "2026-04-23",
+      "sourceId": "google-news",
+      "sourceName": "東京都政策企画局",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "imageTriedAt": "2026-12-13",
+      "articleUrl": "https://www.seisakukikaku.metro.tokyo.lg.jp/collaboration/9tokenshi/89web",
+      "image": "https://www.seisakukikaku.metro.tokyo.lg.jp/documents/158990/5052145/opg.png/3c79ba89-ab16-4589-4fad-b5b411615b25?version=1.1&amp;t=1764164520819&amp;imagePreview=1"
+    },
+    {
+      "id": "159xfh7",
+      "title": "バルセロナは全廃決定 日本でも進む“民泊規制強化”の行方",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QNTVwZF9kN3FSLV8wbUVtNkJ6TVJKVDFTakJRZFNtLWJBUDV2cG41U0V2VDBsUk1BR3g4aDNqOEZGTzl1bmFKQXhkd2wyTlE?oc=5",
+      "publishedAt": "2026-04-23",
+      "sourceId": "google-news",
+      "sourceName": "PHPオンライン",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1fav3zv",
@@ -6572,7 +6625,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "44ps0i",
@@ -6596,7 +6649,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "6o4n0h",
@@ -6620,7 +6673,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-14"
     },
     {
@@ -6643,7 +6696,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "qdv0ny",
@@ -6667,7 +6720,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "koo96p",
@@ -6689,7 +6742,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-27",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "gqi8e0",
@@ -6711,7 +6764,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-02",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "tgdxps",
@@ -6735,29 +6788,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "1l7imgp",
-      "title": "民泊の規制強化に向け京都市が有識者会議設置 相次ぐ近隣トラブルに苦情殺到、条例改正へ",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3M3d1UkFqeHBzTjlNSHdSUnRvUWUyV2Q0Z3dXcWtTY1JHU2JDN1pGdWFlOHhFQThYdWNOb0V2WHZHcGRGakJiNzNpbjM5U2dlWjdVUEFMRFZoZDM5STlkX3ZVT1JfNUp3OXQtSno1eEhwWGQ5RVE?oc=5",
-      "publishedAt": "2026-04-15",
-      "sourceId": "google-news",
-      "sourceName": "産経ニュース",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "京都府"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1etlldj",
@@ -6781,7 +6812,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-08",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1dvzu1m",
@@ -6805,7 +6836,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-28",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1cynhj7",
@@ -6829,7 +6860,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://newsdig.tbs.co.jp/articles/rsk/2601526?display"
     },
@@ -6853,7 +6884,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1ra2o8h",
@@ -6877,7 +6908,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-04",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://news.yahoo.co.jp/expert/articles/90f80ab143f5c5166ece71049c2d74a12c8c9ea4",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/nakamuratomohiko/02597987/title-1775498645807.jpeg?exp=10800"
@@ -6904,7 +6935,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "17fjf3m",
@@ -6926,7 +6957,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1sd1xta",
@@ -6948,7 +6979,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-27",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "zwpsem",
@@ -6972,7 +7003,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "19e9hb6",
@@ -6996,7 +7027,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1gw8ipt",
@@ -7020,7 +7051,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "vs501q",
@@ -7044,7 +7075,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-14"
     },
     {
@@ -7067,7 +7098,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "s05dbj",
@@ -7091,7 +7122,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-04",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://dot.asahi.com/articles/-/278920?page",
       "image": "https://aeradot.ismcdn.jp/mwimgs/9/1/1200xm/img_916ae9cc5c17ffad08972fe96757b33a122654.jpg"
@@ -7118,7 +7149,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1rkez2y",
@@ -7142,7 +7173,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-18",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-18",
       "articleUrl": "https://www.asahi.com/articles/ASV3K2GV9V3KOXIE01TM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260317002699_comm.jpg"
@@ -7167,7 +7198,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-24",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1n163km",
@@ -7191,7 +7222,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "17k820m",
@@ -7213,7 +7244,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-16",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "7ugew6",
@@ -7235,7 +7266,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "xrrxp1",
@@ -7257,7 +7288,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-29",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "d9z8iw",
@@ -7281,7 +7312,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "36n10s",
@@ -7305,7 +7336,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "u9kzog",
@@ -7329,7 +7360,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "14r09qu",
@@ -7353,7 +7384,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1p0olzd",
@@ -7377,7 +7408,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "9d6w1a",
@@ -7401,7 +7432,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-16",
       "articleUrl": "https://www.asahi.com/articles/ASV2B1QFPV2BPTIL008M.html",
       "image": "https://imgopt.asahi.com/ogp/AS20260210002697_comm.jpg"
@@ -7428,7 +7459,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "bxoq6m",
@@ -7450,7 +7481,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-16",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "12vl2sp",
@@ -7472,7 +7503,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ihomv5",
@@ -7496,7 +7527,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "i3q68x",
@@ -7518,7 +7549,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "gaa4tv",
@@ -7542,7 +7573,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-27",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "17hu98u",
@@ -7566,7 +7597,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "4ynj0t",
@@ -7590,10 +7621,32 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-21",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-23",
       "articleUrl": "https://www.coolkagawa.jp/news/entry-5292.html",
       "image": "https://www.coolkagawa.jp/media/001/202601/2cce14bbf7e5ba2062a2c09f8241d989dfa23716936284031cb12d53a7a4a962.jpg"
+    },
+    {
+      "id": "aaajy9",
+      "title": "東京・荒川の民泊、経営する中国人らを書類送検 区に虚偽報告疑い",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfSW9veWVDbzF0Wi1ONWg0aURueFVpcTVWWDJabUxGN3hGbVRJSnBaNkxHQVFKakdxYkdJMzYyMVhmbG9PQUc5WUNUYm53YjRDajFES1U1NEZUX3hGNnRkazh5LVlOZkY1bGFyVQ?oc=5",
+      "publishedAt": "2026-01-27",
+      "sourceId": "google-news",
+      "sourceName": "日本経済新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "東京都"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "62mmmt",
@@ -7615,7 +7668,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "z3fksl",
@@ -7639,7 +7692,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1ato39w",
@@ -7663,7 +7716,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-05",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://news.yahoo.co.jp/expert/articles/7d57bd5421df03beaf9456a41c00794369179a45",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/nakamuratomohiko/02502342/title-1768255391879.jpeg?exp=10800"
@@ -7690,7 +7743,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-02",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "cdphea",
@@ -7714,7 +7767,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "13np0",
@@ -7738,7 +7791,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1a9ac7l",
@@ -7762,7 +7815,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1blho6c",
@@ -7786,7 +7839,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "tpx1lf",
@@ -7810,7 +7863,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1f9ym1f",
@@ -7834,7 +7887,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-30",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-30",
       "articleUrl": "https://www.hokkoku.co.jp/articles/-/1964403",
       "image": "https://hokkoku.ismcdn.jp/mwimgs/1/1/1200wm/img_116af64ba397fe38545c58e92d1eeee5231624.jpg"
@@ -7861,7 +7914,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1qqw61j",
@@ -7885,7 +7938,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-04",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-05",
       "articleUrl": "https://www.asahi.com/articles/ASTD941DJTD9UDCB00DM.html",
       "image": "https://imgopt.asahi.com/ogp/AS20251210000675_comm.jpg"
@@ -7910,31 +7963,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
-    },
-    {
-      "id": "1aq67qj",
-      "title": "従業員らの駐在確認できず 京都市が条例違反の簡易宿所を公表",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OdVRtd3VFdnRqZ05LME5GRHJ4bjY4YUFQM2FDQ2UzMEZHUmpfbHNrWVhwdzdHdFZLZUJROVlKLVZPWURpNUd5NFRZemYxVFpPajh0THB4dmg?oc=5",
-      "publishedAt": "2025-12-02",
-      "sourceId": "google-news",
-      "sourceName": "京都新聞デジタル",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "京都府"
-      ],
-      "category": {
-        "id": "local",
-        "name": "自治体ルール"
-      },
-      "businessTypes": [
-        "簡易宿所"
-      ],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "nze725",
@@ -7958,7 +7987,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1qdpcz0",
@@ -7983,7 +8012,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1o7dofh",
@@ -8007,7 +8036,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1bgzq2",
@@ -8031,7 +8060,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1v81oio",
@@ -8055,7 +8084,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1n7psgf",
@@ -8079,7 +8108,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1wowyl5",
@@ -8103,7 +8132,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1smjuyt",
@@ -8127,7 +8156,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-24",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-26",
       "articleUrl": "https://newsdig.tbs.co.jp/articles/rsk/2220413?display"
     },
@@ -8153,7 +8182,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "16rnyvg",
@@ -8177,7 +8206,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "cety5b",
@@ -8199,7 +8228,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "pnpdns",
@@ -8223,7 +8252,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "nlyrhy",
@@ -8247,7 +8276,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ig1ys8",
@@ -8269,7 +8298,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1wjurts",
@@ -8293,7 +8322,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "94mdcc",
@@ -8317,7 +8346,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "51ffol",
@@ -8342,7 +8371,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-14",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-14",
       "articleUrl": "https://www.sankei.com/article/20250829-4HPWBJKSEZKLBEROPFCMTNG4DM/"
     },
@@ -8368,7 +8397,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1phc7v7",
@@ -8392,7 +8421,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1as1a96",
@@ -8416,7 +8445,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "jl3emq",
@@ -8440,7 +8469,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1reujyq",
@@ -8464,7 +8493,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-23",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "12dajcv",
@@ -8488,7 +8517,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "k5abek",
@@ -8512,7 +8541,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-16",
       "articleUrl": "https://www.kyoto-np.co.jp/articles/-/1492571",
       "image": "https://kyoto-np.ismcdn.jp/mwimgs/1/0/1200wm/img_105861ac30838d43c839f77d6639b1ee1004362.jpg"
@@ -8539,7 +8568,7 @@
         "宿泊事業"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "6sy5ba",
@@ -8563,7 +8592,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "15wjz2p",
@@ -8587,7 +8616,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "125r76p",
@@ -8611,7 +8640,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "8ll19t",
@@ -8635,7 +8664,7 @@
         "訪日外国人"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1jhqc98",
@@ -8659,7 +8688,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1gbrbbt",
@@ -8683,7 +8712,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-21",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "76bod7",
@@ -8707,7 +8736,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "8qtdgu",
@@ -8755,7 +8784,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1cdr5mz",
@@ -8779,7 +8808,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "19109ck",
@@ -8803,7 +8832,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "flo5pi",
@@ -8827,7 +8856,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "q2js9i",
@@ -8851,7 +8880,7 @@
         "宿泊旅行統計"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "2qzhhp",
@@ -8899,7 +8928,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "lj5zb6",
@@ -8923,7 +8952,7 @@
         "インバウンド"
       ],
       "fetchedAt": "2026-09-07",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "k9zxfl",
@@ -8947,7 +8976,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ygvyeu",
@@ -8972,6 +9001,30 @@
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
       "lastSeenAt": "2026-10-15"
+    },
+    {
+      "id": "1gy3xy4",
+      "title": "高山市内の「簡易宿所」コロナ禍前の倍以上に ゲストハウスなど急増",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xMXZaaVllMDMzR2N3Sk4zNUpzOUhtSFN4ZlNJY3NjWEF2SlFNMllWOGYtSnhVRkN2UDFiQkFCaWt6ZjZlajVtcWZWdXdIRmxGZWZj?oc=5",
+      "publishedAt": "2024-12-10",
+      "sourceId": "google-news",
+      "sourceName": "中日新聞Web",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "岐阜県"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "簡易宿所"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "c91600",
@@ -9044,6 +9097,30 @@
       "matchedKeywords": [],
       "fetchedAt": "2026-09-07",
       "lastSeenAt": "2026-10-15"
+    },
+    {
+      "id": "m9vcvm",
+      "title": "JR四国、空き家を簡易宿所に改修",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hTG5pVmxrc3Z2WTdEajhFbEI3WnVydy11ZjFvcVlyY3ZFdWNPQV9iYzBOaUNtME5KcDl3RDRPUnpjdXlYWVI3S3dwRkVqdm83eXNlalkwY3M?oc=5",
+      "publishedAt": "2024-07-04",
+      "sourceId": "google-news",
+      "sourceName": "全国賃貸住宅新聞",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "industry",
+        "name": "業界動向"
+      },
+      "businessTypes": [
+        "簡易宿所"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "15p7bk",
@@ -9135,7 +9212,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "cb8b3g",
@@ -9159,7 +9236,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "x18rpo",
@@ -9207,7 +9284,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1q93wsd",
@@ -9231,7 +9308,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "4mvqv",
@@ -9255,7 +9332,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ypglr3",
@@ -9279,7 +9356,31 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
+    },
+    {
+      "id": "1j9dfv2",
+      "title": "悪質“カスハラ”客を拒否できる？ 「改正旅館業法」が施行 “サービス”と“ハラスメント”…線引きは？【#みんなのギモン】",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yeWJOa2ZiSjhIRV9hQ01XNzdDR25zQ2U2Yl9yYjd5RXdFLVB2LVRnZk1TQmhlTXNIbjB4SGZuMXN5RFhOUVBVZFM5OUJfcnJrMTBlT2xUUGljRGNsQ1VMMExCdjctRGRLWFZoZlVLY2lwaFMtRUdLRDlGRHM?oc=5",
+      "publishedAt": "2023-12-14",
+      "sourceId": "google-news",
+      "sourceName": "日テレNEWS NNN",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "law",
+        "name": "法改正"
+      },
+      "businessTypes": [
+        "簡易宿所"
+      ],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "ej4yj9",
@@ -9303,7 +9404,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "62e9y4",
@@ -9327,7 +9428,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1f1ilet",
@@ -9351,7 +9452,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-29",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-06",
       "articleUrl": "https://web.pref.hyogo.lg.jp/kf14/jigyousyoukei.html",
       "image": "https://web.pref.hyogo.lg.jp/shared/site_2026rn/images/sns/logo.jpg"
@@ -9402,7 +9503,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-09-18",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-09-18",
       "articleUrl": "https://www.gov-online.go.jp/article/202311/entry-9839.html",
       "image": "https://www.gov-online.go.jp/assets/useful/ryokan1.webp"
@@ -9451,7 +9552,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "11fsdio",
@@ -9569,7 +9670,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "e0fw0m",
@@ -9615,7 +9716,29 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-11",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
+    },
+    {
+      "id": "1a022u5",
+      "title": "各種申請・届出（生活衛生関係）",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1US1qQnJxMHlkRktLQmZrZUhweW1CbEU4amZPbk50SWgxb2hjb2hPTlZ1clhRbW4zQkV3bE1OYWFlVnRZYnNKNjgwZXkyLVEydnM3Qmp5N3I1dmRBV1pKOUpjNDZkMll4d1dn?oc=5",
+      "publishedAt": "2022-05-31",
+      "sourceId": "google-news",
+      "sourceName": "兵庫県",
+      "via": "報道各社（Google ニュース経由）",
+      "isPrimary": false,
+      "areas": [
+        "全国"
+      ],
+      "category": {
+        "id": "start",
+        "name": "開業"
+      },
+      "businessTypes": [],
+      "score": 3,
+      "matchedKeywords": [],
+      "fetchedAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1fox5r",
@@ -9639,7 +9762,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-03",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "181xswy",
@@ -9663,7 +9786,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-12",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "150bold",
@@ -9687,7 +9810,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-10",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1pkb3w3",
@@ -9711,7 +9834,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-10-10",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-10-10",
       "articleUrl": "https://www.nikkei.com/article/DGKKZO47839930W9A720C1ML0000/"
     },
@@ -9738,34 +9861,10 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-14",
-      "lastSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-13",
       "imageTriedAt": "2026-11-14",
       "articleUrl": "https://invest-online.jp/column/pattern-of-vacation-rental2-13897/",
       "image": "https://invest-online.jp/wp/wp-content/uploads/2019/05/minpaku_ec.jpg"
-    },
-    {
-      "id": "z5hi90",
-      "title": "寝るだけじゃない「進化形」カプセル 簡易宿所が増加",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6RVpBVVBSSDl4QXFOZFpjN1g4QVEzb0NkTU9TdnROaGVJYnNpVWFZakhNYjEwSktTMlEtNWl3bklTaktKcVBudFYyX2NUa1IzcHFXNXNVa3dsbDRfTW1LbklpUTB6dw?oc=5",
-      "publishedAt": "2019-05-13",
-      "sourceId": "google-news",
-      "sourceName": "朝日新聞",
-      "via": "報道各社（Google ニュース経由）",
-      "isPrimary": false,
-      "areas": [
-        "全国"
-      ],
-      "category": {
-        "id": "industry",
-        "name": "業界動向"
-      },
-      "businessTypes": [
-        "簡易宿所"
-      ],
-      "score": 3,
-      "matchedKeywords": [],
-      "fetchedAt": "2026-12-09",
-      "lastSeenAt": "2026-12-12"
     },
     {
       "id": "1s5vmdq",
@@ -9789,7 +9888,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-06",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "xxnes8",
@@ -9813,7 +9912,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-11-26",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "1lr08qz",
@@ -9837,7 +9936,7 @@
       "score": 3,
       "matchedKeywords": [],
       "fetchedAt": "2026-12-05",
-      "lastSeenAt": "2026-12-12"
+      "lastSeenAt": "2026-12-13"
     },
     {
       "id": "10yru4r",
