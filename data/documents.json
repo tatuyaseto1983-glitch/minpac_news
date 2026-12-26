@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "id": "mhlw-ryokan",
       "name": "厚生労働省 旅館業のページ",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000110603.html",
-      "fetchedAt": "2026-12-25",
+      "fetchedAt": "2026-12-26",
       "sections": [
         {
           "title": "関係法令",
@@ -303,7 +303,7 @@
                 },
                 {
                   "title": "旅館業法違反のおそれがあると自治体が把握している事案について",
-                  "url": "https://www.mhlw.go.jp/stf/newpage_68847.html",
+                  "url": "https://www.mhlw.go.jp/stf/newpage_78360.html",
                   "date": null,
                   "fileType": "ページ",
                   "size": null
